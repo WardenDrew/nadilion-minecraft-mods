@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_glowstone_dust": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "minecraft:glowstone_dust"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["haskellfam:glowstone_glass"]
+  }
+}

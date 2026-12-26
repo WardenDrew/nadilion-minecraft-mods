@@ -1,0 +1,36 @@
+{
+  "parent": "minecraft:block/block",
+  "gui_light": "front",
+  "textures": {
+    "lens": "minecraft:block/sculk",
+    "rim": "minecraft:block/tinted_glass",
+    "particle": "#lens"
+  },
+  "elements": [
+    {
+      "from": [3, 3, 7],
+      "to": [13, 13, 9],
+      "faces": {
+        "north": {"texture": "#rim"},
+        "south": {"texture": "#rim"},
+        "west": {"texture": "#rim"},
+        "east": {"texture": "#rim"},
+        "up": {"texture": "#rim"},
+        "down": {"texture": "#rim"}
+      }
+    },
+    {
+      "from": [4, 4, 6.75],
+      "to": [12, 12, 9.25],
+      "faces": {
+        "north": {"texture": "#lens"},
+        "south": {"texture": "#lens"}
+      }
+    }
+  ],
+  "display": {
+    "gui": {
+      "rotation": [12, 20, 20]
+    }
+  }
+}

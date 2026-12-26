@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "haskellfam:block/sink"},
+    "facing=east": {"model": "haskellfam:block/sink", "y": 90},
+    "facing=south": {"model": "haskellfam:block/sink", "y": 180},
+    "facing=west": {"model": "haskellfam:block/sink", "y": 270}
+  }
+}

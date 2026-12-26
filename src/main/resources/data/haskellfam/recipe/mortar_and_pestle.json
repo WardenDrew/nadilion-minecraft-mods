@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" S ", "S S", " S "],
+  "key": {
+    "S": "#haskellfam:mortar_and_pestle_stone"
+  },
+  "result": {
+    "id": "haskellfam:mortar_and_pestle"
+  }
+}

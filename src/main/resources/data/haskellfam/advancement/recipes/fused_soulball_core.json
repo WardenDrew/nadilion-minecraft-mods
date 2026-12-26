@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_cold_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "haskellfam:cold_soulball_core"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["haskellfam:fused_soulball_core_from_smelting", "haskellfam:fused_soulball_core_from_blasting"]
+  }
+}

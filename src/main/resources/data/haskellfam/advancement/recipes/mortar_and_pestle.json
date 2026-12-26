@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_stone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "#haskellfam:mortar_and_pestle_stone"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["haskellfam:mortar_and_pestle"]
+  }
+}

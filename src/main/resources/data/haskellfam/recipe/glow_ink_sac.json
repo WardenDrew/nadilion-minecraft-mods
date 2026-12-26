@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["GGG", "GIG", "GGG"],
+  "key": {
+    "G": "minecraft:glowstone_dust",
+    "I": "minecraft:ink_sac"
+  },
+  "result": {
+    "id": "minecraft:glow_ink_sac"
+  }
+}

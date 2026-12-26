@@ -1,0 +1,6 @@
+{
+  "parent": "haskellfam:block/wildflower_center",
+  "textures": {
+    "flower": "minecraft:block/allium"
+  }
+}

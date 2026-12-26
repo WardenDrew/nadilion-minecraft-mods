@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "haskellfam:herbal_powder",
+    "haskellfam:herbal_powder",
+    "minecraft:honey_bottle"
+  ],
+  "result": {
+    "id": "haskellfam:honey_poultice"
+  }
+}

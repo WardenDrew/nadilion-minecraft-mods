@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "haskellfam",
+  "version": "${version}",
+  "name": "HaskellFam",
+  "description": "Soulballs, Soulbound, custom loot, Echo Glasses, and more.",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.haskellfam.Main"],
+    "client": ["com.haskellfam.client.ClientMain"]
+  },
+  "mixins": ["haskellfam.mixins.json", "haskellfam.compat.mixins.json"],
+  "accessWidener": "haskellfam.classtweaker",
+  "depends": {
+    "fabricloader": ">=0.19.5",
+    "fabric-creative-tab-api-v1": "*",
+    "fabric-events-interaction-v0": "*",
+    "fabric-item-api-v1": "*",
+    "fabric-lifecycle-events-v1": "*",
+    "fabric-registry-sync-v0": "*",
+    "fabric-rendering-v1": "*",
+    "fabric-resource-loader-v1": "*",
+    "minecraft": "26.3",
+    "java": ">=25"
+  }
+}

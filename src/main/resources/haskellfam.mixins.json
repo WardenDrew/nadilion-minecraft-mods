@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "package": "com.haskellfam.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BaseSpawnerAccessor",
+    "SpawnerPlacementMixin",
+    "SpawnerTooltipMixin",
+    "EchoGlassesBlindnessMixin",
+    "EchoGlassesSoundRangeMixin",
+    "FishingHookMixin",
+    "InfinityBowMixin",
+    "EnchantedItemEntityMixin",
+    "SugarCaneBlockMixin",
+    "XpGemHoldMixin",
+    "SoulboundEnchantmentMixin",
+    "SoulboundPlayerDropsMixin",
+    "SoulboundRespawnMixin",
+    "SoulboundBookLootMixin"
+  ],
+  "client": ["EchoGlassesFogMixin", "XpGemInventoryMixin", "XpGemInputMixin", "SoulboundBookModelMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

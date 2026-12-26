@@ -1,0 +1,34 @@
+plugins {
+    id 'net.fabricmc.fabric-loom' version '1.17.21'
+}
+
+version = '1.10.0'
+
+loom {
+    accessWidenerPath = file('src/main/resources/haskellfam.classtweaker')
+}
+
+dependencies {
+    minecraft 'com.mojang:minecraft:26.3'
+    implementation 'net.fabricmc:fabric-loader:0.19.5'
+    include(implementation('net.fabricmc.fabric-api:fabric-api-base:2.0.6+fcdff87f5d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-creative-tab-api-v1:5.0.21+fcdff87f5d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-events-interaction-v0:5.3.7+b9b88df45d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-item-api-v1:14.7.0+cf6bc2db5d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-lifecycle-events-v1:4.1.9+ffef5f675d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-networking-api-v1:6.3.9+b9b88df45d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-registry-sync-v0:8.0.2+1ca9f6365d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-rendering-v1:27.0.14+901a437c5d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-resource-loader-v1:3.1.0+5af7744b5d'))
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+}
+
+processResources {
+    inputs.property 'version', project.version
+    filesMatching('fabric.mod.json') {
+        expand(version: project.version)
+    }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["III", "RFR", "III"],
+  "key": {
+    "I": "minecraft:iron_nugget",
+    "R": "minecraft:redstone",
+    "F": "haskellfam:fused_soulball_core"
+  },
+  "result": {
+    "id": "haskellfam:soulball"
+  }
+}

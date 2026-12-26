@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" L ", "LGL", " L "],
+  "key": {
+    "G": "minecraft:glow_ink_sac",
+    "L": "minecraft:lapis_lazuli"
+  },
+  "result": {
+    "id": "haskellfam:magic_ink"
+  }
+}

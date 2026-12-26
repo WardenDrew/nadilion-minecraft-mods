@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "haskellfam:mortar_and_pestle",
+    "#minecraft:small_flowers"
+  ],
+  "result": {
+    "id": "haskellfam:herbal_powder"
+  }
+}

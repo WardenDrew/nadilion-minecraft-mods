@@ -2,7 +2,7 @@ plugins {
     id 'net.fabricmc.fabric-loom' version '1.17.21'
 }
 
-version = '1.11.0'
+version = '1.14.0'
 
 loom {
     accessWidenerPath = file('src/main/resources/haskellfam.classtweaker')
@@ -17,6 +17,7 @@ dependencies {
     include(implementation('net.fabricmc.fabric-api:fabric-item-api-v1:14.7.0+cf6bc2db5d'))
     include(implementation('net.fabricmc.fabric-api:fabric-lifecycle-events-v1:4.1.9+ffef5f675d'))
     include(implementation('net.fabricmc.fabric-api:fabric-networking-api-v1:6.3.9+b9b88df45d'))
+    include(implementation('net.fabricmc.fabric-api:fabric-object-builder-api-v1:24.1.10+3434d6d95d'))
     include(implementation('net.fabricmc.fabric-api:fabric-registry-sync-v0:8.0.2+1ca9f6365d'))
     include(implementation('net.fabricmc.fabric-api:fabric-rendering-v1:27.0.14+901a437c5d'))
     include(implementation('net.fabricmc.fabric-api:fabric-resource-loader-v1:3.1.0+5af7744b5d'))

@@ -1,6 +1,10 @@
 package com.haskellfam.registry;
 
+import com.haskellfam.item.EchoCompass;
+import com.haskellfam.item.EchoTunerItem;
 import net.fabricmc.fabric.api.creativetab.v1.CreativeModeTabEvents;
+import net.fabricmc.fabric.api.event.player.UseBlockCallback;
+import net.fabricmc.fabric.api.networking.v1.PayloadTypeRegistry;
 import net.minecraft.core.Registry;
 import net.minecraft.core.component.DataComponents;
 import net.minecraft.core.registries.BuiltInRegistries;
@@ -21,6 +25,15 @@ public final class EchoItems {
     }
 
     public static void register() {
+        EchoCompass.register();
+        ResourceKey<Item> key = ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath("haskellfam", "echo_tuner"));
+        Item tuner = Registry.register(BuiltInRegistries.ITEM, key,
+                new EchoTunerItem(new Item.Properties().setId(key).durability(128).enchantable(12)));
+        PayloadTypeRegistry.clientboundPlay().register(EchoTunerItem.Pulse.TYPE, EchoTunerItem.Pulse.CODEC);
+        UseBlockCallback.EVENT.register(EchoTunerItem::tune);
+        CreativeModeTabEvents.modifyOutputEvent(ResourceKey.create(Registries.CREATIVE_MODE_TAB,
+                Identifier.withDefaultNamespace("tools_and_utilities"))).register(output -> output.accept(tuner));
+
         Item echoLens = registerItem("echo_lens", new Item.Properties());
         echoGlasses = registerItem("echo_glasses", new Item.Properties().stacksTo(1)
                 .component(DataComponents.EQUIPPABLE, Equippable.builder(EquipmentSlot.HEAD)

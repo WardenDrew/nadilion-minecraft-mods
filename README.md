@@ -8,9 +8,15 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 - Sulfur cubes drop 0–2 slimeballs and 1–2 sulfur when killed without splitting.
 - Monster spawners drop one echo shard when mined with a pickaxe. A Silk Touch pickaxe drops the spawner itself and keeps its mob type when placed again. The item tooltip shows which mob it contains. A plain spawner item starts with a Zombie.
 - All sculk shriekers can summon Wardens, including those placed by players or grown by sculk catalysts. The usual warning levels, cooldowns, difficulty, and Warden spawning game rule still apply.
-- Each time a sculk catalyst spreads a patch of sculk, 1–3 Endermites spawn nearby if there is room and monster spawning is enabled.
+- Each sculk catalyst bloom releases 1–3 blind Sculk Mites if there is room and monster spawning is enabled. They investigate vibrations within 12 blocks, flee player sounds within 5 blocks, and burrow into nearby sculk when idle. Sneak to pass them quietly.
+- Sculk Mites absorb loose XP and the souls of dying mobs within 5 blocks. Their cyan markings brighten as they feed. At 20 XP, a mite with enough room grows into a Sculk Walker.
+- Sculk Walkers hunt players even in daylight. They climb walls, have 36 health and 10 armor, and deal 7 base damage. Each drops 1–3 Sculk Chitin.
+- The Echo Compass replaces the Recovery Compass, including existing ones. Surround a compass with eight echo shards to craft it. Hold it in either hand to see glowing outlines through walls around other players carrying one anywhere in their inventory. Only holders see these outlines, within normal player tracking range.
+- Craft an Echo Tuner with echo shards in both top corners, a diamond in the center, and Sculk Chitin to its left, right, and below. Right-click ore to hear a pulse and see other matching ore through walls for five seconds. It checks loaded blocks within 64 blocks of the sample, including other host stones. The tuner has 128 durability, a two-second cooldown, and accepts Unbreaking but rejects Mending.
 - Make each Echo Lens with eight echo shards around a glass block. For Echo Glasses, use the iron helmet pattern with Echo Lenses in the two top corners. Equip the glasses in the helmet slot for stronger Blindness and expanding radial pulses at sound sources within 32 blocks, even through walls.
 - Craft an XP Gem with echo shards in the four corners, a diamond in the center, and a gold ingot in the top center. Sneak-use to store 5 XP points or use to withdraw them. Hold use to repeat every 5 ticks, or every tick after five seconds. Changing sneak mode ends the hold until you release and press use again. Each gem holds up to 50,000 XP points and shows its fill bar even when empty.
+- Craft an XP Obelisk with echo shards at the top center and center, a sculk catalyst at the bottom center, and Sculk Chitin in the four remaining slots of the bottom two rows. Insert an XP Gem to store or withdraw levels. The gem stays in the obelisk until removed and drops when the block breaks.
+- The obelisk displays the gem's XP and equivalent level from zero. Enter a level count to change your own level by that amount. Hover over Deposit or Withdraw to check the point cost. Deposit All and Withdraw All include partial levels and respect the gem's capacity. Repair All spends one gem XP per two durability, rounded up per damaged Mending item, including armor and offhand gear.
 - Left-click another player with the XP Gem to give them 5 XP and play the XP pickup sound without dealing damage or knockback.
 - Fishing bites take 3–12 seconds after the bobber settles with open sky, no rain, and no Lure. Under cover, the countdown advances on 75% of ticks and speeds up as needed to meet a 15-second cap. Each catch drops 8–16 one-point XP orbs.
 - Bows with Infinity shoot regular arrows without carrying ammo. Use a bow without Infinity to shoot tipped or spectral arrows.
@@ -47,9 +53,20 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 
 ## Install
 
-Put `haskellfam-1.11.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
+Put `haskellfam-1.14.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
 
 For multiplayer, install the mod on the server and each client. Echo Glasses use a custom item and client-side sound visuals.
+
+## Deploy to Prism Launcher on Linux
+
+Run `./deploy.sh` after building. It uses the JAR in `build/libs/` matching the version in `build.gradle`. Menu keys work immediately. Press Enter after typing text or choosing a number from a list of 10 or more modpacks.
+
+1. Press `l` to add this machine or `r` to add a remote. For a remote, enter an SSH alias or `user@host`, then press Enter for automatic Prism discovery or type an absolute instances directory. To add a local search directory, set `PRISM_INSTANCES` before running the script.
+2. Choose that host’s modpack by number. Repeat for each machine, then press `d` to review the selections and paths.
+3. Coordinate closing Minecraft with everyone before installing. Prism can stay open. Press `r` to refresh statuses, `b` to go back and add hosts, or `q` to cancel.
+4. Press `y` to install immediately, even if a game reports running or unknown. The script verifies each staged JAR with SHA-256, replaces the installed version and removes old HaskellFam JARs and `.jar.bak` files. It keeps no backup.
+
+The script uses Bash, Linux utilities and local `unzip`. Local installs require no SSH. For remotes, OpenSSH handles authentication in your terminal. Each remote needs SFTP for the upload and SSH shell access for discovery, status checks and installation.
 
 ## Build
 

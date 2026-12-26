@@ -7,7 +7,8 @@
     "SpawnerPlacementMixin",
     "SpawnerTooltipMixin",
     "SculkShriekerBlockEntityMixin",
-    "SculkVeinBlockMixin",
+    "SculkCatalystListenerMixin",
+    "ExperienceOrbAccessor",
     "EchoGlassesBlindnessMixin",
     "EchoGlassesSoundRangeMixin",
     "FishingHookMixin",
@@ -20,7 +21,7 @@
     "SoulboundRespawnMixin",
     "SoulboundBookLootMixin"
   ],
-  "client": ["EchoGlassesFogMixin", "XpGemInventoryMixin", "XpGemInputMixin", "SoulboundBookModelMixin"],
+  "client": ["EchoCompassGlowMixin", "EchoGlassesFogMixin", "XpGemInventoryMixin", "XpGemInputMixin", "SoulboundBookModelMixin"],
   "injectors": {
     "defaultRequire": 1
   }

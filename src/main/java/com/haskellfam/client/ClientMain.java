@@ -2,8 +2,10 @@ package com.haskellfam.client;
 
 import com.haskellfam.item.XpGemHold;
 import com.haskellfam.item.XpGemItem;
+import com.haskellfam.registry.SculkCreatures;
 import com.haskellfam.registry.Sinks;
 import com.haskellfam.registry.Soulballs;
+import com.haskellfam.registry.XpObelisks;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
@@ -22,8 +24,13 @@ import net.minecraft.world.phys.EntityHitResult;
 public final class ClientMain implements ClientModInitializer {
     @Override
     public void onInitializeClient() {
+        EchoCompassOutlines.register();
+        OrePulse.register();
         EntityRendererRegistry.register(Soulballs.PROJECTILE, ThrownItemRenderer::new);
+        EntityRendererRegistry.register(SculkCreatures.MITE, SculkRenderer::mite);
+        EntityRendererRegistry.register(SculkCreatures.WALKER, SculkRenderer::walker);
         MenuScreens.register(Sinks.MENU, SinkScreen::new);
+        MenuScreens.register(XpObelisks.MENU, XpObeliskScreen::new);
         ClientLifecycleEvents.CLIENT_STARTED.register(minecraft -> minecraft.getSoundManager()
                 .addListener((sound, event, range) -> EchoGlassesPulses.onSound(sound)));
         ClientTickEvents.START_CLIENT_TICK.register(ClientMain::updateXpGemHold);

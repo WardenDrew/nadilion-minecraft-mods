@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_sculk_chitin": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "haskellfam:sculk_chitin"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["haskellfam:xp_obelisk"]
+  }
+}

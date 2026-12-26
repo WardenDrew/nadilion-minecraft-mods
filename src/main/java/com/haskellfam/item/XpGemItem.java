@@ -21,7 +21,7 @@ import net.minecraft.world.level.Level;
 public final class XpGemItem extends Item {
     private static final String XP_POINTS_KEY = "haskellfam_xp_points";
     private static final int POINTS_PER_TRANSFER = 5;
-    private static final int CAPACITY = 50_000;
+    public static final int CAPACITY = 50_000;
     private static final int TRANSFER_INTERVAL = 5;
     private static final int FAST_TRANSFER_INTERVAL = 1;
     private static final int ACCELERATION_TICKS = 100;
@@ -149,11 +149,11 @@ public final class XpGemItem extends Item {
         return false;
     }
 
-    private static void setStoredPoints(ItemStack stack, int points) {
+    public static void setStoredPoints(ItemStack stack, int points) {
         CustomData.update(DataComponents.CUSTOM_DATA, stack, data -> data.putInt(XP_POINTS_KEY, points));
     }
 
-    private static int storedPoints(ItemStack stack) {
+    public static int storedPoints(ItemStack stack) {
         CustomData data = stack.getOrDefault(DataComponents.CUSTOM_DATA, CustomData.EMPTY);
         return Math.max(0, data.copyTag().getIntOr(XP_POINTS_KEY, 0));
     }

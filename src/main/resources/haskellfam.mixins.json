@@ -6,6 +6,8 @@
     "BaseSpawnerAccessor",
     "SpawnerPlacementMixin",
     "SpawnerTooltipMixin",
+    "SculkShriekerBlockEntityMixin",
+    "SculkVeinBlockMixin",
     "EchoGlassesBlindnessMixin",
     "EchoGlassesSoundRangeMixin",
     "FishingHookMixin",

@@ -7,6 +7,8 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 - Cows drop 2–5 leather, with 3 and 4 most common. Looting adds its usual bonus.
 - Sulfur cubes drop 0–2 slimeballs and 1–2 sulfur when killed without splitting.
 - Monster spawners drop one echo shard when mined with a pickaxe. A Silk Touch pickaxe drops the spawner itself and keeps its mob type when placed again. The item tooltip shows which mob it contains. A plain spawner item starts with a Zombie.
+- All sculk shriekers can summon Wardens, including those placed by players or grown by sculk catalysts. The usual warning levels, cooldowns, difficulty, and Warden spawning game rule still apply.
+- Each time a sculk catalyst spreads a patch of sculk, 1–3 Endermites spawn nearby if there is room and monster spawning is enabled.
 - Make each Echo Lens with eight echo shards around a glass block. For Echo Glasses, use the iron helmet pattern with Echo Lenses in the two top corners. Equip the glasses in the helmet slot for stronger Blindness and expanding radial pulses at sound sources within 32 blocks, even through walls.
 - Craft an XP Gem with echo shards in the four corners, a diamond in the center, and a gold ingot in the top center. Sneak-use to store 5 XP points or use to withdraw them. Hold use to repeat every 5 ticks, or every tick after five seconds. Changing sneak mode ends the hold until you release and press use again. Each gem holds up to 50,000 XP points and shows its fill bar even when empty.
 - Left-click another player with the XP Gem to give them 5 XP and play the XP pickup sound without dealing damage or knockback.
@@ -45,7 +47,7 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 
 ## Install
 
-Put `haskellfam-1.10.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
+Put `haskellfam-1.11.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
 
 For multiplayer, install the mod on the server and each client. Echo Glasses use a custom item and client-side sound visuals.
 

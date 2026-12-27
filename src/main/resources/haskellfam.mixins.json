@@ -13,6 +13,7 @@
     "EchoGlassesSoundRangeMixin",
     "FishingHookMixin",
     "InfinityBowMixin",
+    "InventoryTotemMixin",
     "EnchantedItemEntityMixin",
     "SugarCaneBlockMixin",
     "XpGemHoldMixin",

@@ -10,7 +10,8 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 - All sculk shriekers can summon Wardens, including those placed by players or grown by sculk catalysts. The usual warning levels, cooldowns, difficulty, and Warden spawning game rule still apply.
 - Each sculk catalyst bloom releases 1–3 blind Sculk Mites if there is room and monster spawning is enabled. They investigate vibrations within 12 blocks, flee player sounds within 5 blocks, and burrow into nearby sculk when idle. Sneak to pass them quietly.
 - Sculk Mites absorb loose XP and the souls of dying mobs within 5 blocks. Their cyan markings brighten as they feed. At 20 XP, a mite with enough room grows into a Sculk Walker.
-- Sculk Walkers hunt players even in daylight. They climb walls, have 36 health and 10 armor, and deal 7 base damage. Each drops 1–3 Sculk Chitin.
+- Sculk Walkers emerge with a roar and a burst of sculk souls. They hunt players even in daylight, climb walls, have 36 health and 10 armor, and deal 5 base damage. Each drops 1–3 Sculk Chitin.
+- Find the Sculk Mite and Sculk Walker spawn eggs in the Creative Spawn Eggs tab or by searching JEI.
 - The Echo Compass replaces the Recovery Compass, including existing ones. Surround a compass with eight echo shards to craft it. Hold it in either hand to see glowing outlines through walls around other players carrying one anywhere in their inventory. Only holders see these outlines, within normal player tracking range.
 - Craft an Echo Tuner with echo shards in both top corners, a diamond in the center, and Sculk Chitin to its left, right, and below. Right-click ore to hear a pulse and see other matching ore through walls for five seconds. It checks loaded blocks within 64 blocks of the sample, including other host stones. The tuner has 128 durability, a two-second cooldown, and accepts Unbreaking but rejects Mending.
 - Make each Echo Lens with eight echo shards around a glass block. For Echo Glasses, use the iron helmet pattern with Echo Lenses in the two top corners. Equip the glasses in the helmet slot for stronger Blindness and expanding radial pulses at sound sources within 32 blocks, even through walls.
@@ -43,6 +44,7 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 - Craft one Budding Amethyst block from one Block of Amethyst and one ghast tear in any arrangement.
 - Craft one Crying Obsidian from one obsidian and one ghast tear in any arrangement.
 - Craft an Uncharged Totem of Undying with emeralds in the top corners, gold ingots above, below, and on both sides of a central echo shard. Surround the uncharged totem with eight lapis lazuli to craft a Totem of Undying.
+- Totems of Undying stack up to 16. When a hit would kill you, one totem activates from your main hand, offhand, hotbar, or main inventory, in that order.
 - Craft a Poultice with paper and one Herbal Powder, a Honey Poultice with paper, two Herbal Powder, and a honey bottle, or a Disinfecting Poultice with paper, three Herbal Powder, a honey bottle, and Rubbing Alcohol. Crafting returns an empty bottle for each bottled ingredient. Hold use for two seconds to heal 2, 6, or 10 hearts, respectively.
 - Craft a Sink with full Bricks blocks down both outside columns, a copper ingot in the top-middle slot, and water buckets in the center and bottom-middle slots. Right-click the Sink to open its menu, or right-click with an empty bucket or glass bottle to fill it directly. The input slot fills one container per second. Hoppers can feed it from above or behind and collect from below. Dispensers facing the Sink can also fill empty buckets.
 - Craft one Wildflower Seed from any four small flowers in any arrangement. Plant it on farmland and harvest the mature Wildflowers for one to three random small flowers and wheat-style seed drops, including the Fortune bonus.
@@ -53,7 +55,7 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 
 ## Install
 
-Put `haskellfam-1.14.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
+Put `haskellfam-1.15.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
 
 For multiplayer, install the mod on the server and each client. Echo Glasses use a custom item and client-side sound visuals.
 

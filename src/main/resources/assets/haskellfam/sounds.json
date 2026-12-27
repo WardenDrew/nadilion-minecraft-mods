@@ -1,0 +1,44 @@
+{
+  "entity.sculk_walker.ambient": {
+    "subtitle": "subtitles.haskellfam.entity.sculk_walker.ambient",
+    "sounds": [
+      "haskellfam:entity/sculk_walker/ambient1",
+      "haskellfam:entity/sculk_walker/ambient2",
+      "haskellfam:entity/sculk_walker/ambient3"
+    ]
+  },
+  "entity.sculk_walker.step": {
+    "subtitle": "subtitles.haskellfam.entity.sculk_walker.step",
+    "sounds": [
+      "haskellfam:entity/sculk_walker/step1",
+      "haskellfam:entity/sculk_walker/step2",
+      "haskellfam:entity/sculk_walker/step3"
+    ]
+  },
+  "entity.sculk_walker.attack": {
+    "subtitle": "subtitles.haskellfam.entity.sculk_walker.attack",
+    "sounds": [
+      "haskellfam:entity/sculk_walker/attack1",
+      "haskellfam:entity/sculk_walker/attack2"
+    ]
+  },
+  "entity.sculk_walker.hurt": {
+    "subtitle": "subtitles.haskellfam.entity.sculk_walker.hurt",
+    "sounds": [
+      "haskellfam:entity/sculk_walker/hurt1",
+      "haskellfam:entity/sculk_walker/hurt2"
+    ]
+  },
+  "entity.sculk_walker.death": {
+    "subtitle": "subtitles.haskellfam.entity.sculk_walker.death",
+    "sounds": [
+      "haskellfam:entity/sculk_walker/death"
+    ]
+  },
+  "entity.sculk_walker.spawn": {
+    "subtitle": "subtitles.haskellfam.entity.sculk_walker.spawn",
+    "sounds": [
+      "haskellfam:entity/sculk_walker/spawn"
+    ]
+  }
+}

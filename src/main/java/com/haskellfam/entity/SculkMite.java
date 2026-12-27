@@ -121,8 +121,7 @@ public final class SculkMite extends Monster implements VibrationSystem, Vibrati
             if (storedXp() < MATURITY_XP) {
                 collectOrbs(level);
             } else if (level.noCollision(this, SculkCreatures.WALKER.getSpawnAABB(position()))) {
-                convertTo(SculkCreatures.WALKER, ConversionParams.single(this, true, true),
-                        walker -> walker.playSound(SoundEvents.SCULK_CATALYST_BLOOM));
+                convertTo(SculkCreatures.WALKER, ConversionParams.single(this, true, true), walker -> {});
                 return;
             }
         }

@@ -37,6 +37,10 @@ import net.minecraft.world.level.gameevent.GameEvent;
 import net.minecraft.world.phys.BlockHitResult;
 
 public final class EchoTunerItem extends Item {
+    // The shared tag enables tuning, but only specific ore families expand a pulse's matches.
+    private static final TagKey<Block> COMMON_ORES = TagKey.create(Registries.BLOCK,
+            Identifier.fromNamespaceAndPath("c", "ores"));
+
     public EchoTunerItem(Properties properties) {
         super(properties);
     }
@@ -60,7 +64,7 @@ public final class EchoTunerItem extends Item {
         }
         BlockPos pos = hit.getBlockPos();
         BlockState state = level.getBlockState(pos);
-        if (!state.is(BlockTags.ORES) && !state.is(Blocks.ANCIENT_DEBRIS)
+        if (!state.is(COMMON_ORES) && !state.is(BlockTags.ORES) && !state.is(Blocks.ANCIENT_DEBRIS)
                 && state.typeHolder().tags().noneMatch(EchoTunerItem::isOreFamily)) {
             return InteractionResult.PASS;
         }

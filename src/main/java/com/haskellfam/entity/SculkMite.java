@@ -39,7 +39,7 @@ import net.minecraft.world.level.storage.ValueOutput;
 import net.minecraft.world.phys.Vec3;
 
 public final class SculkMite extends Monster implements VibrationSystem, VibrationSystem.User {
-    public static final int MATURITY_XP = 20;
+    public static final int MATURITY_XP = 5;
     private static final int FEED_RADIUS = 5;
     private static final int IDLE_TICKS = 100;
     private static final EntityDataAccessor<Integer> XP =
@@ -56,8 +56,11 @@ public final class SculkMite extends Monster implements VibrationSystem, Vibrati
 
     public SculkMite(EntityType<? extends SculkMite> type, Level level) {
         super(type, level);
-        // Killing the brood must not start an endless cycle of catalyst blooms.
-        skipDropExperience();
+    }
+
+    @Override
+    protected int getBaseExperienceReward(ServerLevel level) {
+        return storedXp();
     }
 
     public static AttributeSupplier.Builder createAttributes() {
@@ -173,7 +176,7 @@ public final class SculkMite extends Monster implements VibrationSystem, Vibrati
 
     private void consume(ServerLevel level, long amount) {
         wake();
-        entityData.set(XP, (int) Math.min(MATURITY_XP, storedXp() + amount));
+        entityData.set(XP, (int) Math.min(Integer.MAX_VALUE, storedXp() + amount));
         level.sendParticles(ParticleTypes.SCULK_SOUL, getX(), getY() + 0.48, getZ(), 2, 0.2, 0, 0.2, 0);
         playSound(SoundEvents.SCULK_CATALYST_BLOOM, 0.5F, 1.3F);
     }
@@ -282,7 +285,7 @@ public final class SculkMite extends Monster implements VibrationSystem, Vibrati
     @Override
     protected void readAdditionalSaveData(ValueInput input) {
         super.readAdditionalSaveData(input);
-        entityData.set(XP, Math.clamp(input.getIntOr("SculkXp", 0), 0, MATURITY_XP));
+        entityData.set(XP, Math.max(0, input.getIntOr("SculkXp", 0)));
         entityData.set(BURROWED, input.getBooleanOr("Burrowed", false));
     }
 }

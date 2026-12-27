@@ -1,6 +1,8 @@
 package com.haskellfam.block;
 
+import com.haskellfam.registry.XpObelisks;
 import net.minecraft.core.BlockPos;
+import net.minecraft.core.particles.ParticleTypes;
 import net.minecraft.world.InteractionResult;
 import net.minecraft.world.MenuProvider;
 import net.minecraft.world.entity.player.Player;
@@ -9,6 +11,8 @@ import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.EntityBlock;
 import net.minecraft.world.level.block.entity.BlockEntity;
+import net.minecraft.world.level.block.entity.BlockEntityTicker;
+import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.shapes.CollisionContext;
@@ -32,6 +36,24 @@ public final class XpObeliskBlock extends Block implements EntityBlock {
     @Override
     public BlockEntity newBlockEntity(BlockPos pos, BlockState state) {
         return new XpObeliskBlockEntity(pos, state);
+    }
+
+    @Override
+    public <T extends BlockEntity> BlockEntityTicker<T> getTicker(Level level, BlockState state, BlockEntityType<T> type) {
+        if (!level.isClientSide() || type != XpObelisks.BLOCK_ENTITY) {
+            return null;
+        }
+        return (world, pos, block, entity) -> {
+            var random = world.getRandom();
+            if (((XpObeliskBlockEntity) entity).isEmpty() || random.nextInt(4) != 0) {
+                return;
+            }
+            // Enchant glyphs start at the supplied offset and drift inward and down.
+            double angle = random.nextDouble() * Math.TAU;
+            double radius = 0.55 + random.nextDouble() * 0.35;
+            world.addParticle(ParticleTypes.ENCHANT, pos.getX() + 0.5, pos.getY() + 1.6, pos.getZ() + 0.5,
+                    Math.cos(angle) * radius, random.nextDouble() * 0.55, Math.sin(angle) * radius);
+        };
     }
 
     @Override

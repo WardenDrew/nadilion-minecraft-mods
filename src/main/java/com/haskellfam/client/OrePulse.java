@@ -6,11 +6,11 @@ import java.util.List;
 import java.util.function.Predicate;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
 import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
+import net.fabricmc.fabric.api.client.rendering.v1.hud.VanillaHudElements;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.multiplayer.ClientLevel;
 import net.minecraft.core.BlockPos;
-import net.minecraft.gizmos.GizmoStyle;
-import net.minecraft.gizmos.Gizmos;
 import net.minecraft.world.level.Level;
 import net.minecraft.world.level.block.state.BlockState;
 import net.minecraft.world.level.chunk.LevelChunkSection;
@@ -27,12 +27,19 @@ final class OrePulse {
     static void register() {
         ClientPlayNetworking.registerGlobalReceiver(Pulse.TYPE, (pulse, context) ->
                 active = new OrePulse(context.client().level, pulse));
+        HudElementRegistry.attachElementBefore(VanillaHudElements.CROSSHAIR, Pulse.TYPE.id(), (graphics, delta) -> {
+            Minecraft client = Minecraft.getInstance();
+            if (active != null && active.level == client.level && active.remaining > 0) {
+                OreHighlights.draw(graphics, client.gameRenderer.mainCamera(), active.positions,
+                        Math.min(220, active.remaining * 11));
+            }
+        });
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (active != null) {
                 if (client.level != active.level || active.remaining == 0 || active.positions.isEmpty()) {
                     active = null;
                 } else if (!client.isPaused()) {
-                    active.draw(client);
+                    active.tick();
                 }
             }
         });
@@ -44,16 +51,9 @@ final class OrePulse {
         positions = scan(level, pulse.origin(), matches);
     }
 
-    private void draw(Minecraft client) {
-        int alpha = Math.min(220, remaining * 11);
+    private void tick() {
         remaining--;
-        var style = GizmoStyle.strokeAndFill(alpha << 24 | 0x63FFF9, 2.0F, (alpha / 5) << 24 | 0x04EBFF);
         positions.removeIf(pos -> !matches.test(level.getBlockState(pos)));
-        try (var ignored = client.collectPerTickGizmos()) {
-            for (BlockPos pos : positions) {
-                Gizmos.cuboid(pos, style).setAlwaysOnTop();
-            }
-        }
     }
 
     // Scan only loaded chunks and skip whole sections whose palettes lack the tuned ore.

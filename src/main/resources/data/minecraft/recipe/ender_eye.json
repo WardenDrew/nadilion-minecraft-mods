@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": ["BEB", "HPC", "BSB"],
+  "key": {
+    "B": "minecraft:blaze_powder",
+    "E": "minecraft:echo_shard",
+    "H": "minecraft:creaking_heart",
+    "P": "minecraft:ender_pearl",
+    "C": "minecraft:prismarine_crystals",
+    "S": "minecraft:nether_star"
+  },
+  "result": {
+    "id": "minecraft:ender_eye"
+  }
+}

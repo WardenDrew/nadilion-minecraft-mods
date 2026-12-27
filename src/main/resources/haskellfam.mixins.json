@@ -6,6 +6,7 @@
     "BaseSpawnerAccessor",
     "SpawnerPlacementMixin",
     "SpawnerTooltipMixin",
+    "EndPhantomSpawningMixin",
     "SculkShriekerBlockEntityMixin",
     "SculkCatalystListenerMixin",
     "ExperienceOrbAccessor",

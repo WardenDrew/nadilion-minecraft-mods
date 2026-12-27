@@ -63,7 +63,8 @@ final class SculkRenderer<T extends Mob> extends MobRenderer<T, SculkRenderer.St
     public void extractRenderState(T mob, State state, float partialTick) {
         super.extractRenderState(mob, state, partialTick);
         if (mob instanceof SculkMite mite) {
-            state.glow = 0.35F + 0.65F * mite.storedXp() / SculkMite.MATURITY_XP;
+            float maturity = Math.min(1F, (float) mite.storedXp() / SculkMite.MATURITY_XP);
+            state.glow = 0.35F + 0.65F * maturity;
             state.burrowDepth = mite.burrowDepth();
         } else {
             state.glow = 1;

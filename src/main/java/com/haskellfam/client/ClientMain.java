@@ -9,6 +9,7 @@ import com.haskellfam.registry.XpObelisks;
 import net.fabricmc.api.ClientModInitializer;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientLifecycleEvents;
 import net.fabricmc.fabric.api.client.event.lifecycle.v1.ClientTickEvents;
+import net.fabricmc.fabric.api.client.rendering.v1.BlockEntityRendererRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.fabricmc.fabric.api.event.client.player.ClientPreAttackCallback;
 import net.fabricmc.fabric.api.client.rendering.v1.hud.HudElementRegistry;
@@ -26,6 +27,7 @@ public final class ClientMain implements ClientModInitializer {
     public void onInitializeClient() {
         EchoCompassOutlines.register();
         OrePulse.register();
+        BlockEntityRendererRegistry.register(XpObelisks.BLOCK_ENTITY, XpObeliskRenderer::new);
         EntityRendererRegistry.register(Soulballs.PROJECTILE, ThrownItemRenderer::new);
         EntityRendererRegistry.register(SculkCreatures.MITE, SculkRenderer::mite);
         EntityRendererRegistry.register(SculkCreatures.WALKER, SculkRenderer::walker);

@@ -128,6 +128,12 @@ on_client() {
 [[ -n $version && -f $source_jar ]] || fail "Missing $source_jar. Run ./gradlew build first."
 work=$(mktemp -d /tmp/haskellfam-deploy.XXXXXXXX)
 declare -a remotes=() games=() names=() labels=() uploads=()
+close_connection() {
+    local socket=$work/ssh-$1
+    if [[ -S $socket ]]; then ssh -S "$socket" -O exit "${remotes[$1]}" >/dev/null 2>&1 || true; fi
+    rm -f -- "$socket"
+}
+
 cleanup() {
     local i socket upload
     for i in "${!remotes[@]}"; do
@@ -136,8 +142,7 @@ cleanup() {
         if [[ -n $upload ]]; then
             ssh -oBatchMode=yes -S "$socket" "${remotes[i]}" "rm -f -- '$upload/mod.jar' && rmdir -- '$upload'" || true
         fi
-        if [[ -S $socket ]]; then ssh -S "$socket" -O exit "${remotes[i]}" >/dev/null 2>&1 || true; fi
-        rm -f -- "$socket"
+        close_connection "$i"
     done
     rm -f -- "$work/list" "$work/mod.jar"
     rmdir -- "$work"
@@ -187,17 +192,31 @@ add_host() {
             fi
         done
         label=$remote
-        while true; do
-            read -rp 'Prism instances directory (Enter for automatic discovery): ' extra
-            [[ $extra != q ]] || exit 0
-            [[ -z $extra || $extra == /* ]] && break
-            echo 'Use an absolute path.'
-        done
+        extra=''
     fi
 
     remotes[i]=$remote
+    while true; do
+        page "Looking for Prism instances on $label"
+        on_client "$i" list_instances "$extra" > "$work/list"
+        [[ -s $work/list || -z $remote ]] && break
+
+        page "No Prism instances found on $label"
+        menu_key '[s] Skip host  [m] Enter instances directory manually' sm
+        if [[ $key == s ]]; then
+            close_connection "$i"
+            unset 'remotes[i]'
+            return 0
+        fi
+        while true; do
+            read -rp 'Absolute path to the Prism instances directory: ' extra
+            [[ $extra != q ]] || exit 0
+            [[ $extra == /* ]] && break
+            echo 'Use an absolute path.'
+        done
+    done
+
     page "Choose a modpack on $label"
-    on_client "$i" list_instances "$extra" > "$work/list"
     while IFS= read -r -d '' name && IFS= read -r -d '' game && IFS= read -r -d '' status; do
         packs+=("$name")
         paths+=("$game")
@@ -249,12 +268,19 @@ while true; do
 
     while true; do
         page "Review $jar"
+        all_stopped=true
         for i in "${!games[@]}"; do
             status=$(on_client "$i" instance_status "${games[i]}") || status=unknown
+            [[ $status == stopped ]] || all_stopped=false
             printf '  %s  →  %s  [%s]\n    %s/mods\n\n' "${labels[i]}" "${names[i]}" "$status" "${games[i]}"
         done
-        echo 'Status is informational. Installation removes old HaskellFam JARs and backups.'
-        menu_key '[y] Install  [r] Recheck  [b] Back' yrb
+        if [[ $all_stopped == true ]]; then
+            echo 'Keep all games closed until deployment completes. Installation removes old HaskellFam JARs and backups.'
+            menu_key '[y] Install  [r] Recheck  [b] Back' yrb
+        else
+            echo 'All selected games must report stopped before installation. Close Minecraft and recheck.'
+            menu_key '[r] Recheck  [b] Back' rb
+        fi
         case $key in
             y) break 2 ;;
             b) break ;;

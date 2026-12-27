@@ -13,7 +13,7 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 - Sculk Walkers emerge with a roar and a burst of sculk souls. They hunt players even in daylight, climb walls, have 36 health and 10 armor, and deal 5 base damage. Each drops 1–3 Sculk Chitin.
 - Find the Sculk Mite and Sculk Walker spawn eggs in the Creative Spawn Eggs tab or by searching JEI.
 - The Echo Compass replaces the Recovery Compass, including existing ones. Surround a compass with eight echo shards to craft it. Hold it in either hand to see glowing outlines through walls around other players carrying one anywhere in their inventory. Only holders see these outlines, within normal player tracking range.
-- Craft an Echo Tuner with echo shards in both top corners, a diamond in the center, and Sculk Chitin to its left, right, and below. Right-click ore, including modded blocks tagged `c:ores`, to hear a pulse and see matching ore through walls for five seconds. It checks loaded blocks within 64 blocks of the sample, including other host stones. The tuner has 128 durability, a two-second cooldown, and accepts Unbreaking but rejects Mending.
+- Craft an Echo Tuner with echo shards in both top corners, a diamond in the center, and Sculk Chitin to its left, right, and below. Right-click ore, including modded blocks tagged `c:ores`, to highlight the clicked block and all matching ore in loaded chunks within 64 blocks, including other host stones. The cyan overlay shows through walls and becomes more transparent with distance from the clicked block. All highlights fade in together over one second, hold for three seconds, then fade out over three seconds. The tuner has 128 durability, a two-second cooldown, and accepts Unbreaking but rejects Mending.
 - Make each Echo Lens with eight echo shards around a glass block. For Echo Glasses, use the iron helmet pattern with Echo Lenses in the two top corners. Equip the glasses in the helmet slot for stronger Blindness and expanding radial pulses at sound sources within 32 blocks, even through walls.
 - Craft an XP Gem with echo shards in the four corners, a diamond in the center, and a gold ingot in the top center. Sneak-use to store 5 XP points or use to withdraw them. Hold use to repeat every 5 ticks, or every tick after five seconds. Changing sneak mode ends the hold until you release and press use again. Each gem holds up to 50,000 XP points and shows its fill bar even when empty.
 - Craft an XP Obelisk with echo shards at the top center and center, a sculk catalyst at the bottom center, and Sculk Chitin in the four remaining slots of the bottom two rows. Insert an XP Gem to store or withdraw levels. The inserted gem floats and spins above the obelisk amid enchanting glyphs. It stays in the obelisk until removed and drops when the block breaks.
@@ -57,7 +57,7 @@ A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
 
 ## Install
 
-Put `haskellfam-1.16.0.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
+Put `haskellfam-1.16.2.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
 
 For multiplayer, install the mod on the server and each client. Echo Glasses use a custom item and client-side sound visuals.
 
@@ -65,10 +65,10 @@ For multiplayer, install the mod on the server and each client. Echo Glasses use
 
 Run `./deploy.sh` after building. It uses the JAR in `build/libs/` matching the version in `build.gradle`. Menu keys work immediately. Press Enter after typing text or choosing a number from a list of 10 or more modpacks.
 
-1. Press `l` to add this machine or `r` to add a remote. For a remote, enter an SSH alias or `user@host`, then press Enter for automatic Prism discovery or type an absolute instances directory. To add a local search directory, set `PRISM_INSTANCES` before running the script.
+1. Press `l` to add this machine or `r` to add a remote. For a remote, enter an SSH alias or `user@host` and log in. Discovery starts automatically. If no instances are found, press `s` to skip the host or `m` to enter the absolute path to its instances directory. To add a local search directory, set `PRISM_INSTANCES` before running the script.
 2. Choose that host’s modpack by number. Repeat for each machine, then press `d` to review the selections and paths.
 3. Coordinate closing Minecraft with everyone before installing. Prism can stay open. Press `r` to refresh statuses, `b` to go back and add hosts, or `q` to cancel.
-4. Press `y` to install immediately, even if a game reports running or unknown. The script verifies each staged JAR with SHA-256, replaces the installed version and removes old HaskellFam JARs and `.jar.bak` files. It keeps no backup.
+4. Once every game reports `stopped`, press `y` to install. Keep Minecraft closed on all selected hosts until deployment finishes. The script does not recheck after confirmation. The script verifies each staged JAR with SHA-256, replaces the installed version and removes old HaskellFam JARs and `.jar.bak` files. It keeps no backup.
 
 The script uses Bash, Linux utilities and local `unzip`. Local installs require no SSH. For remotes, OpenSSH handles authentication in your terminal. Each remote needs SFTP for the upload and SSH shell access for discovery, status checks and installation.
 

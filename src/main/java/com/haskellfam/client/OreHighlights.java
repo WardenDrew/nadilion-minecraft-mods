@@ -16,7 +16,8 @@ import org.joml.Matrix4fc;
 import org.joml.Vector4f;
 
 // Project all matches into one HUD batch so terrain depth and world shaders cannot hide the pulse.
-record OreHighlights(ScreenRectangle bounds, Matrix4fc projection, Vec3 eye, List<BlockPos> positions, int alpha)
+record OreHighlights(ScreenRectangle bounds, Matrix4fc projection, Vec3 eye, List<OrePulse.Highlight> highlights,
+        float fade)
         implements GuiElementRenderState {
     // Corner bits are X=1, Y=2, Z=4. Each face winds outwards.
     private static final int[][] FACES = {
@@ -24,10 +25,11 @@ record OreHighlights(ScreenRectangle bounds, Matrix4fc projection, Vec3 eye, Lis
             {2, 6, 7, 3}, {0, 2, 3, 1}, {4, 5, 7, 6}
     };
 
-    static void draw(GuiGraphicsExtractor graphics, Camera camera, List<BlockPos> positions, int alpha) {
+    static void draw(GuiGraphicsExtractor graphics, Camera camera, List<OrePulse.Highlight> highlights,
+            float fade) {
         var screen = new ScreenRectangle(0, 0, graphics.guiWidth(), graphics.guiHeight());
         graphics.guiRenderState.addGuiElement(new OreHighlights(screen,
-                camera.getViewRotationProjectionMatrix(new Matrix4f()), camera.position(), List.copyOf(positions), alpha));
+                camera.getViewRotationProjectionMatrix(new Matrix4f()), camera.position(), highlights, fade));
     }
 
     @Override
@@ -51,7 +53,13 @@ record OreHighlights(ScreenRectangle bounds, Matrix4fc projection, Vec3 eye, Lis
         for (int i = 0; i < corners.length; i++) {
             corners[i] = new Vector4f();
         }
-        for (BlockPos pos : positions) {
+        Vector4f[] inset = {new Vector4f(), new Vector4f(), new Vector4f(), new Vector4f()};
+        for (var ore : highlights) {
+            int alpha = Math.round(ore.alpha() * fade);
+            if (alpha == 0) {
+                continue;
+            }
+            BlockPos pos = ore.pos();
             float x = (float) (pos.getX() - eye.x);
             float y = (float) (pos.getY() - eye.y);
             float z = (float) (pos.getZ() - eye.z);
@@ -66,41 +74,35 @@ record OreHighlights(ScreenRectangle bounds, Matrix4fc projection, Vec3 eye, Lis
                 }
             }
             for (int[] face : FACES) {
-                drawFace(vertices, corners[face[0]], corners[face[1]], corners[face[2]], corners[face[3]]);
+                drawFace(vertices, corners, face, inset, alpha);
             }
         }
     }
 
-    private void drawFace(VertexConsumer out, Vector4f a, Vector4f b, Vector4f c, Vector4f d) {
+    private static void drawFace(VertexConsumer out, Vector4f[] corners, int[] face, Vector4f[] inset, int alpha) {
+        Vector4f a = corners[face[0]], b = corners[face[1]], c = corners[face[2]], d = corners[face[3]];
         // Ignore faces crossing the camera and back faces, which would double the tint.
         if (Math.min(Math.min(a.w, b.w), Math.min(c.w, d.w)) <= Camera.PROJECTION_Z_NEAR
                 || (b.x - a.x) * (c.y - a.y) >= (b.y - a.y) * (c.x - a.x)) {
             return;
         }
-        int fill = (alpha / 5) << 24 | 0x04EBFF;
-        out.addVertex(a.x, a.y, 0).setColor(fill);
-        out.addVertex(b.x, b.y, 0).setColor(fill);
-        out.addVertex(c.x, c.y, 0).setColor(fill);
-        out.addVertex(d.x, d.y, 0).setColor(fill);
-        edge(out, a, b);
-        edge(out, b, c);
-        edge(out, c, d);
-        edge(out, d, a);
-    }
-
-    private void edge(VertexConsumer out, Vector4f a, Vector4f b) {
-        float dx = b.x - a.x;
-        float dy = b.y - a.y;
-        float length = (float) Math.sqrt(dx * dx + dy * dy);
-        if (length < 0.01F) {
-            return;
+        // Feather each face from a solid core to zero opacity at the projected block boundary.
+        float cx = (a.x + b.x + c.x + d.x) * 0.25F;
+        float cy = (a.y + b.y + c.y + d.y) * 0.25F;
+        int cyan = 0x04EBFF;
+        int fill = alpha << 24 | cyan;
+        for (int i = 0; i < 4; i++) {
+            Vector4f p = corners[face[i]];
+            inset[i].set(p.x + (cx - p.x) * 0.35F, p.y + (cy - p.y) * 0.35F, 0, 1);
+            out.addVertex(inset[i].x, inset[i].y, 0).setColor(fill);
         }
-        float nx = -dy * 0.5F / length;
-        float ny = dx * 0.5F / length;
-        int stroke = alpha << 24 | 0x63FFF9;
-        out.addVertex(a.x + nx, a.y + ny, 0).setColor(stroke);
-        out.addVertex(b.x + nx, b.y + ny, 0).setColor(stroke);
-        out.addVertex(b.x - nx, b.y - ny, 0).setColor(stroke);
-        out.addVertex(a.x - nx, a.y - ny, 0).setColor(stroke);
+        for (int i = 0; i < 4; i++) {
+            int j = (i + 1) % 4;
+            Vector4f start = corners[face[i]], end = corners[face[j]];
+            out.addVertex(start.x, start.y, 0).setColor(cyan);
+            out.addVertex(end.x, end.y, 0).setColor(cyan);
+            out.addVertex(inset[j].x, inset[j].y, 0).setColor(fill);
+            out.addVertex(inset[i].x, inset[i].y, 0).setColor(fill);
+        }
     }
 }

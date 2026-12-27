@@ -17,11 +17,20 @@ import net.minecraft.world.level.chunk.LevelChunkSection;
 
 final class OrePulse {
     private static final int RADIUS = 64;
-    private static final int DURATION = 100;
+    private static final int FADE_IN = 20;
+    private static final int HOLD = 60;
+    private static final int FADE_OUT = 60;
+    private static final int DURATION = FADE_IN + HOLD + FADE_OUT;
+    private static final int CENTER_ALPHA = 115;
+    private static final int EDGE_ALPHA = 10;
+
+    record Highlight(BlockPos pos, float alpha) {}
+
     private static OrePulse active;
     private final ClientLevel level;
     private final Predicate<BlockState> matches;
-    private final List<BlockPos> positions;
+    private final List<Highlight> highlights;
+    private List<Highlight> snapshot;
     private int remaining = DURATION;
 
     static void register() {
@@ -30,13 +39,13 @@ final class OrePulse {
         HudElementRegistry.attachElementBefore(VanillaHudElements.CROSSHAIR, Pulse.TYPE.id(), (graphics, delta) -> {
             Minecraft client = Minecraft.getInstance();
             if (active != null && active.level == client.level && active.remaining > 0) {
-                OreHighlights.draw(graphics, client.gameRenderer.mainCamera(), active.positions,
-                        Math.min(220, active.remaining * 11));
+                float elapsed = DURATION - active.remaining + delta.getGameTimeDeltaPartialTick(false);
+                OreHighlights.draw(graphics, client.gameRenderer.mainCamera(), active.snapshot, fade(elapsed));
             }
         });
         ClientTickEvents.END_CLIENT_TICK.register(client -> {
             if (active != null) {
-                if (client.level != active.level || active.remaining == 0 || active.positions.isEmpty()) {
+                if (client.level != active.level || active.remaining == 0 || active.highlights.isEmpty()) {
                     active = null;
                 } else if (!client.isPaused()) {
                     active.tick();
@@ -48,17 +57,27 @@ final class OrePulse {
     private OrePulse(ClientLevel level, Pulse pulse) {
         this.level = level;
         matches = pulse.matches();
-        positions = scan(level, pulse.origin(), matches);
+        highlights = scan(level, pulse.origin(), matches);
+        snapshot = List.copyOf(highlights);
     }
 
     private void tick() {
         remaining--;
-        positions.removeIf(pos -> !matches.test(level.getBlockState(pos)));
+        // Keep queued HUD frames immutable and reuse their list until an ore disappears.
+        if (highlights.removeIf(ore -> !matches.test(level.getBlockState(ore.pos())))) {
+            snapshot = List.copyOf(highlights);
+        }
+    }
+
+    static float fade(float elapsed) {
+        float t = elapsed < FADE_IN ? elapsed / FADE_IN : (DURATION - elapsed) / FADE_OUT;
+        t = Math.clamp(t, 0F, 1F);
+        return t * t * (3 - 2 * t);
     }
 
     // Scan only loaded chunks and skip whole sections whose palettes lack the tuned ore.
-    static List<BlockPos> scan(Level level, BlockPos origin, Predicate<BlockState> matches) {
-        List<BlockPos> result = new ArrayList<>();
+    static List<Highlight> scan(Level level, BlockPos origin, Predicate<BlockState> matches) {
+        List<Highlight> result = new ArrayList<>();
         for (int cx = (origin.getX() - RADIUS) >> 4; cx <= (origin.getX() + RADIUS) >> 4; cx++) {
             for (int cz = (origin.getZ() - RADIUS) >> 4; cz <= (origin.getZ() + RADIUS) >> 4; cz++) {
                 var chunk = level.getChunkSource().getChunkNow(cx, cz);
@@ -79,7 +98,7 @@ final class OrePulse {
     }
 
     private static void scanSection(LevelChunkSection section, int x0, int y0, int z0, BlockPos origin,
-            Predicate<BlockState> matches, List<BlockPos> result) {
+            Predicate<BlockState> matches, List<Highlight> result) {
         for (int y = 0; y < 16; y++) {
             int dy = y0 + y - origin.getY();
             for (int z = 0; z < 16; z++) {
@@ -90,9 +109,11 @@ final class OrePulse {
                 }
                 for (int x = 0; x < 16; x++) {
                     int dx = x0 + x - origin.getX();
-                    if (dx * dx <= limit && (dx != 0 || dy != 0 || dz != 0)
-                            && matches.test(section.getBlockState(x, y, z))) {
-                        result.add(new BlockPos(x0 + x, y0 + y, z0 + z));
+                    if (dx * dx <= limit && matches.test(section.getBlockState(x, y, z))) {
+                        BlockPos pos = new BlockPos(x0 + x, y0 + y, z0 + z);
+                        float distance = (float) Math.sqrt(pos.distSqr(origin));
+                        float alpha = CENTER_ALPHA + (EDGE_ALPHA - CENTER_ALPHA) * distance / RADIUS;
+                        result.add(new Highlight(pos, alpha));
                     }
                 }
             }

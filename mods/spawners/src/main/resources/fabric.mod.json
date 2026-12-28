@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_spawners",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Mine a spawner with Silk Touch to keep its mob type. Check the tooltip before placing it, or use a regular pickaxe to collect an echo shard instead.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_spawners/icon.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/spawners#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "mixins": ["ndln_spawners.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

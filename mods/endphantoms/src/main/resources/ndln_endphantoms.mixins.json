@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.nadilion.endphantoms.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "EndPhantomSpawningMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

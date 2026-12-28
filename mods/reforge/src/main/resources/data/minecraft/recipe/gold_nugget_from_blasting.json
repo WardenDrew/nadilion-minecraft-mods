@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "minecraft:golden_shovel",
+    "minecraft:golden_spear"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "minecraft:gold_nugget",
+    "count": 1
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    "betterend:aeternium_sword"
+  ],
+  "cookingtime": 200,
+  "experience": 0.1,
+  "result": {
+    "id": "betterend:aeternium_ingot",
+    "count": 1
+  }
+}

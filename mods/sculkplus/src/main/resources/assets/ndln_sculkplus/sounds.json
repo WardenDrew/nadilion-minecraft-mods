@@ -1,0 +1,44 @@
+{
+  "entity.sculk_walker.ambient": {
+    "subtitle": "subtitles.ndln_sculkplus.entity.sculk_walker.ambient",
+    "sounds": [
+      "ndln_sculkplus:entity/sculk_walker/ambient1",
+      "ndln_sculkplus:entity/sculk_walker/ambient2",
+      "ndln_sculkplus:entity/sculk_walker/ambient3"
+    ]
+  },
+  "entity.sculk_walker.step": {
+    "subtitle": "subtitles.ndln_sculkplus.entity.sculk_walker.step",
+    "sounds": [
+      "ndln_sculkplus:entity/sculk_walker/step1",
+      "ndln_sculkplus:entity/sculk_walker/step2",
+      "ndln_sculkplus:entity/sculk_walker/step3"
+    ]
+  },
+  "entity.sculk_walker.attack": {
+    "subtitle": "subtitles.ndln_sculkplus.entity.sculk_walker.attack",
+    "sounds": [
+      "ndln_sculkplus:entity/sculk_walker/attack1",
+      "ndln_sculkplus:entity/sculk_walker/attack2"
+    ]
+  },
+  "entity.sculk_walker.hurt": {
+    "subtitle": "subtitles.ndln_sculkplus.entity.sculk_walker.hurt",
+    "sounds": [
+      "ndln_sculkplus:entity/sculk_walker/hurt1",
+      "ndln_sculkplus:entity/sculk_walker/hurt2"
+    ]
+  },
+  "entity.sculk_walker.death": {
+    "subtitle": "subtitles.ndln_sculkplus.entity.sculk_walker.death",
+    "sounds": [
+      "ndln_sculkplus:entity/sculk_walker/death"
+    ]
+  },
+  "entity.sculk_walker.spawn": {
+    "subtitle": "subtitles.ndln_sculkplus.entity.sculk_walker.spawn",
+    "sounds": [
+      "ndln_sculkplus:entity/sculk_walker/spawn"
+    ]
+  }
+}

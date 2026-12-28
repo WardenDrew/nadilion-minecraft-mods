@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_endphantoms",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Phantoms spawn alone or in pairs above End islands, even after a good night’s sleep. Overworld spawning stays the same.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_endphantoms/icon.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/endphantoms#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "mixins": ["ndln_endphantoms.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_enchants",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Keep gear with Soulbound, cross lava with Lava Walker and earn extra XP with Soul Harvester. Copy enchanted books with Magic Ink and reach Protection V and Looting V.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_enchants/textures/item/magic_ink.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/enchants#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.enchants.NadilionEnchants"]
+  },
+  "mixins": ["ndln_enchants.mixins.json", "ndln_enchants.compat.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

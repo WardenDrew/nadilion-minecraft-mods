@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_reforge",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Smelt worn equipment in a furnace or blast furnace, or cut leather armor with a knife. Even badly damaged gear gives the full recycling yield.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_reforge/icon.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/reforge#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.reforge.NadilionReforge"]
+  },
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

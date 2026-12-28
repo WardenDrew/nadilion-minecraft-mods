@@ -1,6 +1,0 @@
-{
-  "parent": "haskellfam:block/wildflower_corner",
-  "textures": {
-    "flower": "minecraft:block/dandelion"
-  }
-}

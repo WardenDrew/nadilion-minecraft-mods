@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "betterend:crystalite_leggings",
+    "betterend:aeternium_leggings"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "betterend:terminite_ingot",
+    "count": 3
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_xpstorage",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Store up to 50,000 XP in a gem, give points to another player or use an XP Obelisk to transfer levels and repair gear with Mending.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_xpstorage/textures/item/xp_gem.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/xpstorage#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.xpstorage.NadilionXpStorage"],
+    "client": ["com.nadilion.xpstorage.client.NadilionXpStorageClient"]
+  },
+  "mixins": ["ndln_xpstorage.mixins.json", "ndln_xpstorage.compat.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

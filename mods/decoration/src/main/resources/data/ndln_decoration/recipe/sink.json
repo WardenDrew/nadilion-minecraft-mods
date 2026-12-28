@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["BCB", "BWB", "BWB"],
+  "key": {
+    "B": "minecraft:bricks",
+    "C": "minecraft:copper_ingot",
+    "W": "minecraft:water_bucket"
+  },
+  "result": {
+    "id": "ndln_decoration:sink"
+  }
+}

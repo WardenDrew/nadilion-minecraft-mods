@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    "betternether:nether_ruby_leggings",
+    "betternether:flaming_ruby_leggings"
+  ],
+  "cookingtime": 200,
+  "experience": 0.1,
+  "result": {
+    "id": "betternether:nether_ruby",
+    "count": 3
+  }
+}

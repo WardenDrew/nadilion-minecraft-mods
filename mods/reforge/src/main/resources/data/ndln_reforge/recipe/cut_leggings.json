@@ -1,0 +1,6 @@
+{
+  "type": "ndln_reforge:cut_leather",
+  "equipment": "minecraft:leather_leggings",
+  "knife": "#ndln_reforge:knives",
+  "count": 3
+}

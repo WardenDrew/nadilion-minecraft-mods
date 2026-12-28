@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_bricks": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "minecraft:bricks"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["ndln_decoration:sink"]
+  }
+}

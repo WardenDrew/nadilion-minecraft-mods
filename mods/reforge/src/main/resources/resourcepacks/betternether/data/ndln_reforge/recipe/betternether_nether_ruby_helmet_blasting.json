@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "betternether:nether_ruby_helmet",
+    "betternether:flaming_ruby_helmet"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "betternether:nether_ruby",
+    "count": 2
+  }
+}

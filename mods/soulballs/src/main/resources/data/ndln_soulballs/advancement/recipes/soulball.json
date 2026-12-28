@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_fused_core": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "ndln_soulballs:fused_soulball_core"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["ndln_soulballs:soulball"]
+  }
+}

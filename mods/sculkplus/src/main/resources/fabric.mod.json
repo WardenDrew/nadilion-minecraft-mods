@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_sculkplus",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Sculk Mites feed on XP and grow into wall-climbing Sculk Walkers. Even shriekers you place yourself can summon a Warden.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_sculkplus/textures/item/sculk_chitin.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/sculkplus#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.sculkplus.NadilionSculkPlus"],
+    "client": ["com.nadilion.sculkplus.client.NadilionSculkPlusClient"]
+  },
+  "mixins": ["ndln_sculkplus.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

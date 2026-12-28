@@ -1,0 +1,6 @@
+{
+  "minVersion": "0.8",
+  "package": "com.nadilion.xpstorage.compatibility",
+  "compatibilityLevel": "JAVA_25",
+  "client": ["ImmersiveHotbarGemMixin"]
+}

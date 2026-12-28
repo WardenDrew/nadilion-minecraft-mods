@@ -1,35 +1,39 @@
 plugins {
-    id 'net.fabricmc.fabric-loom' version '1.17.21'
+    id 'net.fabricmc.fabric-loom' version "${loom_version}" apply false
 }
 
-version = '1.16.2'
+subprojects {
+    apply plugin: 'net.fabricmc.fabric-loom'
 
-loom {
-    accessWidenerPath = file('src/main/resources/haskellfam.classtweaker')
-}
+    def modId = rootProject.property("mod.${project.name}.id")
+    def modName = rootProject.property("mod.${project.name}.name")
+    def modVersion = rootProject.property("mod.${project.name}.version")
+    version = modVersion
+    base.archivesName = modId
+    if (project.name != modId) {
+        group = "com.nadilion.${project.name}"
+    }
 
-dependencies {
-    minecraft 'com.mojang:minecraft:26.3'
-    implementation 'net.fabricmc:fabric-loader:0.19.5'
-    include(implementation('net.fabricmc.fabric-api:fabric-api-base:2.0.6+fcdff87f5d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-creative-tab-api-v1:5.0.21+fcdff87f5d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-events-interaction-v0:5.3.7+b9b88df45d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-item-api-v1:14.7.0+cf6bc2db5d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-lifecycle-events-v1:4.1.9+ffef5f675d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-networking-api-v1:6.3.9+b9b88df45d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-object-builder-api-v1:24.1.10+3434d6d95d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-registry-sync-v0:8.0.2+1ca9f6365d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-rendering-v1:27.0.14+901a437c5d'))
-    include(implementation('net.fabricmc.fabric-api:fabric-resource-loader-v1:3.1.0+5af7744b5d'))
-}
-
-java {
-    toolchain.languageVersion = JavaLanguageVersion.of(25)
-}
-
-processResources {
-    inputs.property 'version', project.version
-    filesMatching('fabric.mod.json') {
-        expand(version: project.version)
+    dependencies {
+        minecraft "com.mojang:minecraft:${rootProject.minecraft_version}"
+        implementation "net.fabricmc:fabric-loader:${rootProject.loader_version}"
+        implementation "net.fabricmc.fabric-api:fabric-api:${rootProject.fabric_api_version}"
+    }
+    java.toolchain.languageVersion = JavaLanguageVersion.of(rootProject.java_version)
+    tasks.named('processResources') {
+        def values = [
+            mod_name: modName,
+            version: modVersion,
+            minecraft_version: rootProject.minecraft_version,
+            loader_version: rootProject.loader_version,
+            java_version: rootProject.java_version
+        ]
+        def dependencies = configurations.implementation.dependencies
+        dependencies.withType(ProjectDependency).each { dependency ->
+            def key = "mod.${dependency.name}.version"
+            values[dependency.name + '_version'] = rootProject.property(key)
+        }
+        inputs.properties(values)
+        filesMatching('fabric.mod.json') { expand(values) }
     }
 }

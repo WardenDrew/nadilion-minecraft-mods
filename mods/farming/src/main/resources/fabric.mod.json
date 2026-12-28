@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_farming",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Plant a mix of small flowers on farmland, turn dirt into grass with seeds and let sugar cane grow up to five blocks tall.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_farming/textures/item/wildflower_seed.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/farming#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.farming.NadilionFarming"]
+  },
+  "mixins": ["ndln_farming.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

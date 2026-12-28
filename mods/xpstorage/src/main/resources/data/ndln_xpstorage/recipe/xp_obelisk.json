@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [" E ", "OEO", "OSO"],
+  "key": {
+    "E": "minecraft:echo_shard",
+    "O": "minecraft:obsidian",
+    "S": "minecraft:sculk_catalyst"
+  },
+  "result": {"id": "ndln_xpstorage:xp_obelisk"}
+}

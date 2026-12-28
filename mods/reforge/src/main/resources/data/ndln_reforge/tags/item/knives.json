@@ -1,0 +1,8 @@
+{
+  "values": [
+    { "id": "#c:tools/knife", "required": false },
+    { "id": "#c:tools/knives", "required": false },
+    { "id": "#c:knives", "required": false },
+    { "id": "#farmersdelight:tools/knives", "required": false }
+  ]
+}

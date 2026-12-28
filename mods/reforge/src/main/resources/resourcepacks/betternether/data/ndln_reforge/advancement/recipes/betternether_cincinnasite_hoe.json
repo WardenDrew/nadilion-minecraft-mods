@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_equipment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "betternether:cincinnasite_hoe",
+              "betternether:cincinnasite_hoe_diamond"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ndln_reforge:betternether_cincinnasite_hoe_smelting",
+      "ndln_reforge:betternether_cincinnasite_hoe_blasting"
+    ]
+  }
+}

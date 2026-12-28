@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_equipment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "betternether:nether_ruby_chestplate",
+              "betternether:flaming_ruby_chestplate"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ndln_reforge:betternether_nether_ruby_chestplate_smelting",
+      "ndln_reforge:betternether_nether_ruby_chestplate_blasting"
+    ]
+  }
+}

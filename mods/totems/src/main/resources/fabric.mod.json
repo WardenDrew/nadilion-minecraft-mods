@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_totems",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Craft Totems of Undying, stack up to 16 and keep both hands free. A lethal hit activates one directly from your inventory.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_totems/textures/item/uncharged_totem.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/totems#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nadilion.totems.NadilionTotems"
+    ]
+  },
+  "mixins": ["ndln_totems.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

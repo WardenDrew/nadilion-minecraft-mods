@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_healingitems",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Use a Mortar & Pestle to turn small flowers into Herbal Powder. Wrap it in paper and add honey or disinfectant to heal up to ten hearts.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_healingitems/textures/item/mortar_and_pestle.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/healingitems#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.nadilion.healingitems.NadilionHealingItems"
+    ]
+  },
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

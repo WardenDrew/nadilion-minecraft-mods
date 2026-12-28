@@ -1,0 +1,24 @@
+{
+  "type": "betterend:infusion",
+  "catalysts": {
+    "east": "minecraft:echo_shard",
+    "north": "betterend:enchanted_petal",
+    "north_east": "minecraft:lapis_lazuli",
+    "north_west": "minecraft:lapis_lazuli",
+    "south": "minecraft:totem_of_undying",
+    "south_east": "minecraft:lapis_lazuli",
+    "south_west": "minecraft:lapis_lazuli",
+    "west": "minecraft:echo_shard"
+  },
+  "group": "enchantment",
+  "input": "minecraft:book",
+  "result": {
+    "components": {
+      "minecraft:stored_enchantments": {
+        "ndln_enchants:soulbound": 1
+      }
+    },
+    "item": "minecraft:enchanted_book"
+  },
+  "time": 375
+}

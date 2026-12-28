@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["EGE", "GSG", " G "],
+  "key": {
+    "E": "minecraft:emerald",
+    "G": "minecraft:gold_ingot",
+    "S": "minecraft:echo_shard"
+  },
+  "result": {
+    "id": "ndln_totems:uncharged_totem"
+  }
+}

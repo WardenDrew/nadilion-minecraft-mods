@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_equipment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "betternether:cincinnasite_axe",
+              "betternether:cincinnasite_axe_diamond"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ndln_reforge:betternether_cincinnasite_axe_smelting",
+      "ndln_reforge:betternether_cincinnasite_axe_blasting"
+    ]
+  }
+}

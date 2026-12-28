@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "ndln_healingitems:herbal_powder",
+    "ndln_healingitems:herbal_powder",
+    "ndln_healingitems:herbal_powder",
+    "minecraft:honey_bottle",
+    "ndln_healingitems:rubbing_alcohol"
+  ],
+  "result": {
+    "id": "ndln_healingitems:disinfecting_poultice"
+  }
+}

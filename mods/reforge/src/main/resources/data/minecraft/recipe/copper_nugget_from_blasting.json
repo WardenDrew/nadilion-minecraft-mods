@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "minecraft:copper_shovel",
+    "minecraft:copper_spear"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "minecraft:copper_nugget",
+    "count": 1
+  }
+}

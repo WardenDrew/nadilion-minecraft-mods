@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "betterend:terminite_helmet"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "betterend:terminite_ingot",
+    "count": 2
+  }
+}

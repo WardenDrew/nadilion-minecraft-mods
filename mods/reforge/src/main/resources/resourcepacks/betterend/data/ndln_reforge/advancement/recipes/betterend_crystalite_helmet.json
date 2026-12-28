@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_equipment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "betterend:crystalite_helmet",
+              "betterend:aeternium_helmet"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ndln_reforge:betterend_crystalite_helmet_smelting",
+      "ndln_reforge:betterend_crystalite_helmet_blasting"
+    ]
+  }
+}

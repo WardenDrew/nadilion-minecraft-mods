@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    "betternether:cincinnasite_leggings"
+  ],
+  "cookingtime": 200,
+  "experience": 0.1,
+  "result": {
+    "id": "betternether:cincinnasite_ingot",
+    "count": 3
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "ndln_farming:block/wildflower_corner",
+  "textures": {
+    "flower": "minecraft:block/oxeye_daisy"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_uncharged_totem": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "ndln_totems:uncharged_totem"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["ndln_totems:totem_of_undying"]
+  }
+}

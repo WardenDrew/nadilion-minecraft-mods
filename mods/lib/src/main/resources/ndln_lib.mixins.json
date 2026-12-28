@@ -1,0 +1,15 @@
+{
+  "required": true,
+  "package": "com.nadilion.lib.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "BaseSpawnerAccessor",
+    "ExperienceOrbAccessor",
+    "ServerAdvancementManagerMixin",
+    "ServerRecipeBookMixin",
+    "TranslatableContentsMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

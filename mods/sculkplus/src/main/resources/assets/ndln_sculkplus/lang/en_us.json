@@ -1,0 +1,14 @@
+{
+  "entity.ndln_sculkplus.sculk_mite": "Sculk Mite",
+  "entity.ndln_sculkplus.sculk_walker": "Sculk Walker",
+  "subtitles.ndln_sculkplus.entity.sculk_walker.ambient": "Sculk Walker growls",
+  "subtitles.ndln_sculkplus.entity.sculk_walker.step": "Sculk Walker stomps",
+  "subtitles.ndln_sculkplus.entity.sculk_walker.attack": "Sculk Walker strikes",
+  "subtitles.ndln_sculkplus.entity.sculk_walker.hurt": "Sculk Walker hurts",
+  "subtitles.ndln_sculkplus.entity.sculk_walker.death": "Sculk Walker dies",
+  "subtitles.ndln_sculkplus.entity.sculk_walker.spawn": "Sculk Walker emerges",
+  "item.ndln_sculkplus.sculk_chitin": "Sculk Chitin",
+  "item.ndln_sculkplus.sculk_mite_spawn_egg": "Sculk Mite Spawn Egg",
+  "item.ndln_sculkplus.sculk_walker_spawn_egg": "Sculk Walker Spawn Egg",
+  "modmenu.summaryTranslation.ndln_sculkplus": "Hunt Sculk Mites before they grow into Walkers."
+}

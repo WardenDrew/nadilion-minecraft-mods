@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_casualmode",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Earn more XP from fishing, get more drops from select ores and mobs, and craft hard-to-find items like tridents and budding amethyst.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_casualmode/icon.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/casualmode#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "mixins": ["ndln_casualmode.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

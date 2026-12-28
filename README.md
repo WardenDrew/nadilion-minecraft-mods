@@ -1,77 +1,129 @@
-# HaskellFam
+# Nadilion mods for Minecraft
 
-A Fabric mod for Minecraft Java Edition 26.3 and Fabric Loader 0.19.5 or newer.
+Choose the features you want for **Minecraft Java Edition 26.3** on Fabric.
+Install [Fabric API](https://modrinth.com/mod/fabric-api) for Minecraft 26.3
+and NadilionLib alongside your selection on the server and each client.
+The mods are built against Fabric API `0.170.0+26.3`. Deployment manages
+only the Nadilion JARs, so install Fabric API separately.
+Open a mod’s guide for recipes, controls and compatibility notes.
 
-- Glowstone drops 3–12 dust, lapis ore drops 4–27 lapis lazuli, and redstone ore drops 4–15 redstone dust. Deepslate ores use the same ranges. Each Fortune level adds a roll and the highest roll wins. Silk Touch drops the block.
-- Craft Glowstone with nine glowstone dust. Craft one Glowstone Glass with a glass block in the center, four glowstone dust around it, and planks in the corners. Its wooden frame surrounds transparent amber glass. It emits light level 15 and drops itself with Silk Touch.
-- Cows drop 2–5 leather, with 3 and 4 most common. Looting adds its usual bonus.
-- Sulfur cubes drop 0–2 slimeballs and 1–2 sulfur when killed without splitting.
-- Monster spawners drop one echo shard when mined with a pickaxe. A Silk Touch pickaxe drops the spawner itself and keeps its mob type when placed again. The item tooltip shows which mob it contains. A plain spawner item starts with a Zombie.
-- All sculk shriekers can summon Wardens, including those placed by players or grown by sculk catalysts. The usual warning levels, cooldowns, difficulty, and Warden spawning game rule still apply.
-- When a sculk catalyst absorbs XP from a death, it tries to spawn 1–3 blind Sculk Mites nearby, even if no blocks convert. Blooms without XP spawn no mites. Mites need room and monster spawning must be enabled. They investigate vibrations within 12 blocks, flee player sounds within 5 blocks, and burrow into nearby sculk when idle. Sneak to pass them quietly.
-- Sculk Mites absorb loose XP and the souls of dying mobs within 5 blocks. Their cyan markings brighten as they feed. When killed by a player, they drop only the XP they have absorbed. Nearby mites and catalysts can claim that XP. At 5 XP, a mite with enough room grows into a Sculk Walker.
-- Sculk Walkers emerge with a roar and a burst of sculk souls. They hunt players even in daylight, climb walls, have 36 health and 10 armor, and deal 5 base damage. Each drops 1–3 Sculk Chitin.
-- Find the Sculk Mite and Sculk Walker spawn eggs in the Creative Spawn Eggs tab or by searching JEI.
-- The Echo Compass replaces the Recovery Compass, including existing ones. Surround a compass with eight echo shards to craft it. Hold it in either hand to see glowing outlines through walls around other players carrying one anywhere in their inventory. Only holders see these outlines, within normal player tracking range.
-- Craft an Echo Tuner with echo shards in both top corners, a diamond in the center, and Sculk Chitin to its left, right, and below. Right-click ore, including modded blocks tagged `c:ores`, to highlight the clicked block and all matching ore in loaded chunks within 64 blocks, including other host stones. The cyan overlay shows through walls and becomes more transparent with distance from the clicked block. All highlights fade in together over one second, hold for three seconds, then fade out over three seconds. The tuner has 128 durability, a two-second cooldown, and accepts Unbreaking but rejects Mending.
-- Make each Echo Lens with eight echo shards around a glass block. For Echo Glasses, use the iron helmet pattern with Echo Lenses in the two top corners. Equip the glasses in the helmet slot for stronger Blindness and expanding radial pulses at sound sources within 32 blocks, even through walls.
-- Craft an XP Gem with echo shards in the four corners, a diamond in the center, and a gold ingot in the top center. Sneak-use to store 5 XP points or use to withdraw them. Hold use to repeat every 5 ticks, or every tick after five seconds. Changing sneak mode ends the hold until you release and press use again. Each gem holds up to 50,000 XP points and shows its fill bar even when empty.
-- Craft an XP Obelisk with echo shards at the top center and center, a sculk catalyst at the bottom center, and Sculk Chitin in the four remaining slots of the bottom two rows. Insert an XP Gem to store or withdraw levels. The inserted gem floats and spins above the obelisk amid enchanting glyphs. It stays in the obelisk until removed and drops when the block breaks.
-- The obelisk displays the gem's XP and equivalent level from zero. Enter a level count to change your own level by that amount. Hover over Deposit or Withdraw to check the point cost. Deposit All and Withdraw All include partial levels and respect the gem's capacity. Repair All spends one gem XP per two durability, rounded up per damaged Mending item, including armor and offhand gear.
-- Left-click another player with the XP Gem to give them 5 XP and play the XP pickup sound without dealing damage or knockback.
-- Fishing bites take 3–12 seconds after the bobber settles with open sky, no rain, and no Lure. Under cover, the countdown advances on 75% of ticks and speeds up as needed to meet a 15-second cap. Each catch drops 8–16 one-point XP orbs.
-- Bows with Infinity shoot regular arrows without carrying ammo. Use a bow without Infinity to shoot tipped or spectral arrows.
-- Craft a Trident with prismarine shards in the top-middle, top-right, and middle-right slots, and breeze rods in the center and bottom-left slots.
-- Lava Walker I–II is available from the enchanting table for boots and is incompatible with Frost Walker. It protects you from magma block damage and turns exposed lava source blocks into temporary magma as you walk. The magma ages back into lava after you leave its range, using Frost Walker's tick delays.
-- Protection V can roll at a level-30 enchanting table. Combine two Protection IV books or compatible armor pieces at an anvil to make Protection V.
-- Looting V can roll at a level-30 enchanting table. Combine two Looting IV books or compatible weapons at an anvil to make Looting V.
-- Soul Harvester I–IV is available from the enchanting table for swords, axes, spears, and tridents. With an enchanted weapon in your main hand, each mob kill has a 25%, 50%, 75%, or 100% chance to drop a bonus equal to its normal XP. The bonus drops as orbs that can repair gear with Mending. Soul Harvester is incompatible with Looting.
-- Dropped enchanted gear and books survive lava and explosions.
-- Sugar cane naturally grows up to five blocks tall.
-- Sulfur fuels 5 brewing batches per item at normal speed. Blaze powder fuels 20.
-- Endermen drop one or two ender pearls with equal odds. Looting adds the vanilla bonus of up to one extra pearl per level.
-- Craft one Eye of Ender with an ender pearl in the center and blaze powder in all four corners. Place an echo shard above the pearl, prismarine crystals to its right, a nether star below it, and a creaking heart to its left.
-- Phantoms roam the skies above End islands alone or in pairs. They spawn alongside other monsters regardless of when you last slept. Overworld spawning is unchanged.
-- Soulbound keeps enchanted tools, weapons, armor, and Traveler's Backpacks through death. It appears in bold aqua in item tooltips and gives enchanted books a distinct cover. Find Soulbound books in loot that offers Mending books or enchant a plain book at an enchanting table, then apply it to gear at an anvil. Soulbound is incompatible with Curse of Binding and Curse of Vanishing.
-- With BetterEnd installed, infuse a plain book with an Enchanted Petal to the north, a Totem of Undying to the south, an Echo Shard on each east and west pedestal, and lapis lazuli on all four diagonals to get a Soulbound book.
-- To make a Cold Soulball Core, place soul sand in the center, lapis lazuli directly above and below it, and gold nuggets in the other six slots. Smelt or blast it into a Fused Soulball Core. To make a Soulball, place the fused core in the center, redstone dust directly to its left and right, and iron nuggets in the other six slots.
-- Throw an empty Soulball at a mob to pull it toward the ball and attempt a capture. Soulballs pass through players. Attempts count as hits from the thrower without dealing damage, so mobs that break free can retaliate or flee as usual. At full health, standard mobs have a 10% capture chance and easy mobs have a 50% chance. Both reach 100% at 10% health or below.
-- A capture drops a non-stackable `Captured <name>` ball. Throw it at a block to release the mob at full health with its previous aggression cleared. Naturally hostile mobs still behave as usual. Misses, failed captures, and successful releases consume the thrown ball.
-- Right-click a monster spawner with a filled Soulball to spend the ball and set the spawner to the captured mob's type.
-- Data packs can extend the `haskellfam:soulball_blacklist` entity type tag, which blocks the Ender Dragon, Wither, and Warden, and the `haskellfam:soulball_easy_capture` tag, which includes farm animals, most fish, frogs, horses, and passive Naturalist wildlife such as deer, ducks, and capybaras.
-- A stonecutter turns cobblestone into gravel, gravel into sand, and cobbled deepslate into flint. Each recipe uses one block and yields one item.
-- Craft a Mortar & Pestle by placing granite, andesite, or diorite in the four slots around the center of a crafting table. Combine it with a magma block and a milk bucket in any order to get four magma cream and an empty bucket. Each batch uses one of the mortar's 256 durability points.
-- Grind any small flower with the Mortar & Pestle to make Herbal Powder. Grind a poisonous potato with an empty glass bottle to make Rubbing Alcohol. Both recipes use one durability point and return the mortar until it breaks. Drinking Rubbing Alcohol deals one heart of damage and causes one minute of Nausea.
-- Craft one poisonous potato from one potato and one spider eye in any arrangement.
-- Craft one Budding Amethyst block from one Block of Amethyst and one ghast tear in any arrangement.
-- Craft one Crying Obsidian from one obsidian and one ghast tear in any arrangement.
-- Craft an Uncharged Totem of Undying with emeralds in the top corners, gold ingots above, below, and on both sides of a central echo shard. Surround the uncharged totem with eight lapis lazuli to craft a Totem of Undying.
-- Totems of Undying stack up to 16. When a hit would kill you, one totem activates from your main hand, offhand, hotbar, or main inventory, in that order.
-- Craft a Poultice with paper and one Herbal Powder, a Honey Poultice with paper, two Herbal Powder, and a honey bottle, or a Disinfecting Poultice with paper, three Herbal Powder, a honey bottle, and Rubbing Alcohol. Crafting returns an empty bottle for each bottled ingredient. Hold use for two seconds to heal 2, 6, or 10 hearts, respectively.
-- Craft a Sink with full Bricks blocks down both outside columns, a copper ingot in the top-middle slot, and water buckets in the center and bottom-middle slots. Right-click the Sink to open its menu, or right-click with an empty bucket or glass bottle to fill it directly. The input slot fills one container per second. Hoppers can feed it from above or behind and collect from below. Dispensers facing the Sink can also fill empty buckets.
-- Craft one Wildflower Seed from any four small flowers in any arrangement. Plant it on farmland and harvest the mature Wildflowers for one to three random small flowers and wheat-style seed drops, including the Fortune bonus.
-- Craft one Grass Seed packet from one dirt block and three wheat seeds in any arrangement. Right-click dirt with the packet to turn it into a grass block.
-- Craft one Glow Ink Sac by surrounding a regular ink sac with eight glowstone dust.
-- Craft Magic Ink by placing a glow ink sac in the center of a crafting table with one lapis lazuli on each side. Combine one Magic Ink, one enchanted book, and one regular book in any arrangement to copy the enchanted book. The original stays in the grid, and the recipe uses up the ink and the regular book.
-- With Farmer's Delight Refabricated installed, three wheat and one egg make four Wheat Dough. The wheat-and-water-bucket recipe is disabled.
+| Player guide | What it does | Fabric ID |
+| --- | --- | --- |
+| [NadilionLib](mods/lib/README.md) | Shared library for Nadilion mods. | `ndln_lib` |
+| [Nadilion Reforge](mods/reforge/README.md) | Recover metal, diamonds and leather from worn gear. | `ndln_reforge` |
+| [Nadilion Casual Mode](mods/casualmode/README.md) | Fish faster and gather more from each trip. | `ndln_casualmode` |
+| [Nadilion Enchants](mods/enchants/README.md) | Keep gear on death, walk on lava and copy books. | `ndln_enchants` |
+| [Nadilion XP Storage](mods/xpstorage/README.md) | Save XP, share it and repair Mending gear. | `ndln_xpstorage` |
+| [Nadilion Echo Items](mods/echoitems/README.md) | Use echo shards to find players, sounds and ores. | `ndln_echoitems` |
+| [Nadilion Decoration](mods/decoration/README.md) | Light up windows and automate water filling. | `ndln_decoration` |
+| [Nadilion Farming](mods/farming/README.md) | Grow flowers, spread grass and harvest taller cane. | `ndln_farming` |
+| [Nadilion End Phantoms](mods/endphantoms/README.md) | Watch for phantoms over the End islands. | `ndln_endphantoms` |
+| [Nadilion Totems](mods/totems/README.md) | Craft totems that work from your inventory. | `ndln_totems` |
+| [Nadilion Spawners](mods/spawners/README.md) | Move monster spawners with Silk Touch. | `ndln_spawners` |
+| [Nadilion Healing Items](mods/healingitems/README.md) | Grind flowers into healing poultices. | `ndln_healingitems` |
+| [Nadilion Soulballs](mods/soulballs/README.md) | Catch mobs, move them or change a spawner. | `ndln_soulballs` |
+| [Nadilion Sculk Plus](mods/sculkplus/README.md) | Hunt Sculk Mites before they grow into Walkers. | `ndln_sculkplus` |
 
-## Install
+[Mod Menu](https://modrinth.com/mod/modmenu) is optional on the client. Select a
+Nadilion mod to see its description and open its player guide, source or issue
+tracker. Enable library visibility to see NadilionLib.
 
-Put `haskellfam-1.16.2.jar` in your Fabric instance's `mods` folder for singleplayer, or the server's `mods` folder for multiplayer. The JAR includes the Fabric API modules it needs.
+## Upgrading an existing world
 
-For multiplayer, install the mod on the server and each client. Echo Glasses use a custom item and client-side sound visuals.
+Back up your world and close Minecraft. Remove the old HaskellFam JAR from
+the server and each client. Deployment only manages mods listed in
+[mods.json](mods.json), so it leaves old HaskellFam installations in place.
+
+Run `./build.sh`, then `./deploy.sh`. Press Enter to keep all mods selected.
+For a partial install, select the mods that provide the features your world
+uses before you open the save. Deployment includes NadilionLib automatically.
+
+Each extracted mod now uses its own Fabric ID as its namespace. For example,
+`haskellfam:sink` loads as `ndln_decoration:sink`. Old registry IDs resolve to
+the new entries when the owning mod is installed. Saved recipes and advancements
+also migrate on load. Vanilla IDs such as `minecraft:recovery_compass` stay the same.
+
+Update custom commands, data packs and resource packs to use the owning mod's
+namespace, including tag references and file paths. See the project table above
+for the Fabric IDs.
+
+## Set up Java
+
+Run `./jvm.sh` from the repository root before the first build. It downloads the
+Adoptium Temurin JDK for the `java_version` in [gradle.properties](gradle.properties),
+verifies its SHA-256 and installs it in `.java/jdk-<major>/`. `build.sh` uses this
+JDK even when another Java is on PATH. Your shell and system Java stay unchanged.
+
+- `./jvm.sh show` prints the active path and version. `./jvm.sh home` prints only the path.
+- `./jvm.sh update` gets the latest patch for the configured major.
+- To switch majors, change `java_version` in the root file and run `./jvm.sh` again.
+
+The scripts target Linux. The JDK installer uses Bash, curl, jq, tar and sha256sum.
+
+`build.sh` defaults `GRADLE_USER_HOME` to this checkout’s ignored `.gradle/`
+directory. It holds the Gradle distribution, Loom and downloaded dependencies.
+Set `GRADLE_USER_HOME` to use a different cache.
+
+Gradle downloads and caches dependencies automatically during the build.
+To change Minecraft, Fabric Loader, Loom or Fabric API versions, edit
+[gradle.properties](gradle.properties) and run `./build.sh`.
+
+## Manage mod releases
+
+Edit [mods.json](mods.json) to add a mod, change its display name or bump its
+release version. Each entry in the `mods` array has a full Fabric `id`, a
+display `name` and a numeric `version` string such as `"1.0.0"`.
+The optional `depends` array lists required mod IDs. Keep it in sync with
+Gradle project dependencies and Fabric metadata. The build script strips
+`projectPrefix` from IDs that start with it to find each project directory.
+
+The version determines the JAR filename, its Fabric metadata and the file
+deployment selects from `dist/`. After changing `ndln_lib`'s version, rebuild
+the gameplay mods to update their minimum library requirement.
+
+## Build and deploy
+
+Run `./build.sh` from the repository root. It takes no arguments and builds
+every mod listed in [mods.json](mods.json) in one Gradle invocation. Once all
+expected JARs are present in `mods/<suffix>/build/libs/`, the script copies
+them to `dist/`. Both build and deployment require Bash and jq.
+
+Run `./deploy.sh` in a terminal. It takes no arguments and always opens the
+deployment menu. All mods start checked, with **Check all / Uncheck all**
+highlighted. Press Space there to clear the
+selection. Move with ↑/↓ or `j`/`k`, press Space to toggle a mod and press
+Enter to continue. Press `a` to toggle all from any row or `q` to cancel.
+
+Deployment includes required libraries automatically. It checks the selected
+`<modid>-<version>.jar` files in `dist/` before prompting for hosts and ignores
+older versions.
+
+## Clean generated files
+
+Run `./clean.sh --dry-run` to list directories and `./clean.sh` to remove them
+when no build is running. It covers `build/`, `dist/`, `tmp/`, `temp/`, `.tmp/` and
+`.gradle/.tmp/` in the root and each mod. It keeps the JDK, Gradle dependency
+caches, sources and game directories. Build again before deploying.
+
+## Add a mod
+
+Each mod lives under `mods/<suffix>/` and has Fabric ID `ndln_<suffix>`.
+Java code goes in `com.nadilion.<suffix>`.
+
+1. Choose a lowercase suffix, such as `lantern`. Create `mods/lantern/build.gradle`. The root build applies Loom and names the JAR `ndln_lantern-<version>.jar`. See [Decoration's build](mods/decoration/build.gradle).
+2. Add `{ "id": "ndln_lantern", "name": "Nadilion Lantern", "version": "1.0.0", "depends": ["ndln_lib"] }` to the `mods` array in [mods.json](mods.json).
+3. Put Java in `src/main/java/com/nadilion/lantern/` and resources in `src/main/resources/` within the mod. Set `id` in `fabric.mod.json` to `ndln_lantern`. Use `${mod_name}` and `${version}` for the display name and release, and `${minecraft_version}`, `${loader_version}` and `${java_version}` for shared versions. See the [library guide](mods/lib/DEVELOPING.md) for NadilionLib.
+4. Start `mods/lantern/README.md` from [mod-readme-template.md](mod-readme-template.md). Document what players can do, how to get started and what they need to install.
+5. Add a player-facing description, author, square PNG icon and contact links to `fabric.mod.json`. Point the homepage at the mod’s README. Add a short `modmenu.summaryTranslation.ndln_lantern` entry in `assets/ndln_lantern/lang/en_us.json`. See [Mod Menu’s metadata guide](https://modrinth.com/mod/modmenu) for optional badges.
+6. Run `./build.sh`, then `./deploy.sh` and select Nadilion Lantern.
 
 ## Deploy to Prism Launcher on Linux
 
-Run `./deploy.sh` after building. It uses the JAR in `build/libs/` matching the version in `build.gradle`. Menu keys work immediately. Press Enter after typing text or choosing a number from a list of 10 or more modpacks.
+After mod selection, the host menu responds to single keys. Press Enter after typing text or choosing a number from a list of 10 or more modpacks.
 
 1. Press `l` to add this machine or `r` to add a remote. For a remote, enter an SSH alias or `user@host` and log in. Discovery starts automatically. If no instances are found, press `s` to skip the host or `m` to enter the absolute path to its instances directory. To add a local search directory, set `PRISM_INSTANCES` before running the script.
 2. Choose that host’s modpack by number. Repeat for each machine, then press `d` to review the selections and paths.
 3. Coordinate closing Minecraft with everyone before installing. Prism can stay open. Press `r` to refresh statuses, `b` to go back and add hosts, or `q` to cancel.
-4. Once every game reports `stopped`, press `y` to install. Keep Minecraft closed on all selected hosts until deployment finishes. The script does not recheck after confirmation. The script verifies each staged JAR with SHA-256, replaces the installed version and removes old HaskellFam JARs and `.jar.bak` files. It keeps no backup.
+4. Once every game reports `stopped`, press `y` to install. Keep Minecraft closed on all selected hosts until deployment finishes. The script does not recheck after confirmation. The script verifies each staged JAR with SHA-256, replaces the installed version and removes old JARs of the selected mods and `.jar.bak` files. It keeps no backup.
 
-The script uses Bash, Linux utilities and local `unzip`. Local installs require no SSH. For remotes, OpenSSH handles authentication in your terminal. Each remote needs SFTP for the upload and SSH shell access for discovery, status checks and installation.
-
-## Build
-
-Run `./gradlew build` with JDK 25. On Windows, run `gradlew.bat build`. The mod JAR is in `build/libs/`.
+The script uses Bash, Linux utilities and local `unzip` and `jq`. Local installs require no SSH. For remotes, OpenSSH handles authentication in your terminal. Each remote needs SFTP for the upload and SSH shell access for discovery, status checks and installation.

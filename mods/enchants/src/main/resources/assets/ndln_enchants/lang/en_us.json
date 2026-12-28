@@ -1,0 +1,10 @@
+{
+  "block.ndln_enchants.temporary_magma": "Temporary Magma",
+  "enchantment.ndln_enchants.lava_walker": "Lava Walker",
+  "enchantment.ndln_enchants.soulbound": "Soulbound",
+  "enchantment.ndln_enchants.soul_harvester": "Soul Harvester",
+  "item.ndln_enchants.magic_ink": "Magic Ink",
+  "item.ndln_enchants.magic_ink.use": "Craft with an enchanted book and a regular book.",
+  "item.ndln_enchants.magic_ink.copy": "Makes a copy and keeps the original.",
+  "modmenu.summaryTranslation.ndln_enchants": "Keep gear on death, walk on lava and copy books."
+}

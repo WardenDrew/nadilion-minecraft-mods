@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ndln_healingitems:mortar_and_pestle",
+    "minecraft:glass_bottle",
+    "minecraft:poisonous_potato"
+  ],
+  "result": {
+    "id": "ndln_healingitems:rubbing_alcohol"
+  }
+}

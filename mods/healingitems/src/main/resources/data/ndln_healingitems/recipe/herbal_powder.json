@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "ndln_healingitems:mortar_and_pestle",
+    "#minecraft:small_flowers"
+  ],
+  "result": {
+    "id": "ndln_healingitems:herbal_powder"
+  }
+}

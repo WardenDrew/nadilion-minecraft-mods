@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "betternether:cincinnasite_helmet"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "betternether:cincinnasite_ingot",
+    "count": 2
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [" S ", "S S", " S "],
+  "key": {
+    "S": "#ndln_healingitems:mortar_and_pestle_stone"
+  },
+  "result": {
+    "id": "ndln_healingitems:mortar_and_pestle"
+  }
+}

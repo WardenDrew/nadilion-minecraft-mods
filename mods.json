@@ -1,0 +1,114 @@
+{
+  "projectPrefix": "ndln_",
+  "mods": [
+    {
+      "id": "ndln_lib",
+      "name": "NadilionLib",
+      "version": "1.0.0"
+    },
+    {
+      "id": "ndln_reforge",
+      "name": "Nadilion Reforge",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_casualmode",
+      "name": "Nadilion Casual Mode",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_enchants",
+      "name": "Nadilion Enchants",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_xpstorage",
+      "name": "Nadilion XP Storage",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_echoitems",
+      "name": "Nadilion Echo Items",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_decoration",
+      "name": "Nadilion Decoration",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_farming",
+      "name": "Nadilion Farming",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_endphantoms",
+      "name": "Nadilion End Phantoms",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_totems",
+      "name": "Nadilion Totems",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_spawners",
+      "name": "Nadilion Spawners",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_healingitems",
+      "name": "Nadilion Healing Items",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_soulballs",
+      "name": "Nadilion Soulballs",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    },
+    {
+      "id": "ndln_sculkplus",
+      "name": "Nadilion Sculk Plus",
+      "version": "1.0.0",
+      "depends": [
+        "ndln_lib"
+      ]
+    }
+  ]
+}

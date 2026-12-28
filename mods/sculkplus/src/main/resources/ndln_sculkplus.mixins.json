@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "package": "com.nadilion.sculkplus.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SculkShriekerBlockEntityMixin",
+    "SculkCatalystListenerMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

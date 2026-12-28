@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.nadilion.farming.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "SugarCaneBlockMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

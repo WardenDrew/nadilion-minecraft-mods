@@ -1,0 +1,8 @@
+{
+  "variants": {
+    "facing=north": {"model": "ndln_decoration:block/sink"},
+    "facing=east": {"model": "ndln_decoration:block/sink", "y": 90},
+    "facing=south": {"model": "ndln_decoration:block/sink", "y": 180},
+    "facing=west": {"model": "ndln_decoration:block/sink", "y": 270}
+  }
+}

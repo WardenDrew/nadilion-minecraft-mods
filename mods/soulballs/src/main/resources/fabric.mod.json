@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_soulballs",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Throw a Soulball to capture a mob. Release it at full health somewhere new or use the filled ball to change what a spawner produces.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_soulballs/textures/item/soulball.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/soulballs#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.soulballs.NadilionSoulballs"],
+    "client": ["com.nadilion.soulballs.client.NadilionSoulballsClient"]
+  },
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

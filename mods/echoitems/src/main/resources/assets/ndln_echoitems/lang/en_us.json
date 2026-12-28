@@ -1,0 +1,8 @@
+{
+  "item.ndln_echoitems.echo_compass.hint": "Hold to see other players carrying an Echo Compass.",
+  "item.ndln_echoitems.echo_lens": "Echo Lens",
+  "item.ndln_echoitems.echo_glasses": "Echo Glasses",
+  "item.ndln_echoitems.echo_tuner": "Echo Tuner",
+  "item.ndln_echoitems.echo_tuner.hint": "Use on ore to reveal matching ore within 64 blocks.",
+  "modmenu.summaryTranslation.ndln_echoitems": "Use echo shards to find players, sounds and ores."
+}

@@ -1,0 +1,17 @@
+{
+  "required": true,
+  "package": "com.nadilion.enchants.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "InfinityBowMixin",
+    "EnchantedItemEntityMixin",
+    "SoulboundEnchantmentMixin",
+    "SoulboundPlayerDropsMixin",
+    "SoulboundRespawnMixin",
+    "SoulboundBookLootMixin"
+  ],
+  "client": ["SoulboundBookModelMixin"],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

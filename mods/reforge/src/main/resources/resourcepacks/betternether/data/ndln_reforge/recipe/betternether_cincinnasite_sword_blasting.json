@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "ingredient": [
+    "betternether:cincinnasite_sword",
+    "betternether:cincinnasite_sword_diamond"
+  ],
+  "cookingtime": 100,
+  "experience": 0.1,
+  "result": {
+    "id": "betternether:cincinnasite_ingot",
+    "count": 1
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_lib",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Provides the shared menus, inventory tools and save migration used by Nadilion mods. Install one copy alongside your chosen mods.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_lib/icon.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/lib#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "custom": {
+    "modmenu": {
+      "badges": ["library"]
+    }
+  },
+  "environment": "*",
+  "accessWidener": "ndln_lib.classtweaker",
+  "mixins": ["ndln_lib.mixins.json"],
+  "depends": {
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

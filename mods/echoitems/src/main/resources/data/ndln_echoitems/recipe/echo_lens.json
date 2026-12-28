@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": ["EEE", "EGE", "EEE"],
+  "key": {
+    "E": "minecraft:echo_shard",
+    "G": "minecraft:glass"
+  },
+  "result": {
+    "id": "ndln_echoitems:echo_lens"
+  }
+}

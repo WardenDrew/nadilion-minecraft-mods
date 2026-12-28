@@ -1,0 +1,11 @@
+{
+  "required": true,
+  "package": "com.nadilion.totems.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "InventoryTotemMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

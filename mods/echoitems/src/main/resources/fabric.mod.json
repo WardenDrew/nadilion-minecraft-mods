@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "ndln_echoitems",
+  "version": "${version}",
+  "name": "${mod_name}",
+  "description": "Spot friends carrying an Echo Compass, see sound waves through walls with Echo Glasses and use the Echo Tuner to find nearby veins of the same ore.",
+  "authors": ["WardenDrew"],
+  "icon": "assets/ndln_echoitems/textures/item/echo_tuner.png",
+  "contact": {
+    "homepage": "https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/echoitems#readme",
+    "sources": "https://github.com/WardenDrew/mc-haskellfam-mod",
+    "issues": "https://github.com/WardenDrew/mc-haskellfam-mod/issues"
+  },
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.nadilion.echoitems.NadilionEchoItems"],
+    "client": ["com.nadilion.echoitems.client.NadilionEchoItemsClient"]
+  },
+  "mixins": ["ndln_echoitems.mixins.json"],
+  "depends": {
+    "ndln_lib": ">=${lib_version}",
+    "fabricloader": ">=${loader_version}",
+    "fabric-api": "*",
+    "minecraft": "${minecraft_version}",
+    "java": ">=${java_version}"
+  }
+}

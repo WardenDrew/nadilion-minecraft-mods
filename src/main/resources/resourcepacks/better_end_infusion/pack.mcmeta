@@ -1,7 +1,0 @@
-{
-  "pack": {
-    "description": "HaskellFam BetterEnd infusion recipes",
-    "min_format": [97, 1],
-    "max_format": [121, 0]
-  }
-}

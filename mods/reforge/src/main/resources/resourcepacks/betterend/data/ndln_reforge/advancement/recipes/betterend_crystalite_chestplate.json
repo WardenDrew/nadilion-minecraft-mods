@@ -1,0 +1,24 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_equipment": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "betterend:crystalite_chestplate",
+              "betterend:aeternium_chestplate"
+            ]
+          }
+        ]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": [
+      "ndln_reforge:betterend_crystalite_chestplate_smelting",
+      "ndln_reforge:betterend_crystalite_chestplate_blasting"
+    ]
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    "betternether:cincinnasite_pickaxe",
+    "betternether:cincinnasite_pickaxe_diamond"
+  ],
+  "cookingtime": 200,
+  "experience": 0.1,
+  "result": {
+    "id": "betternether:cincinnasite_ingot",
+    "count": 1
+  }
+}

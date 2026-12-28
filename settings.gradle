@@ -6,4 +6,15 @@ pluginManagement {
     }
 }
 
-rootProject.name = 'haskellfam'
+rootProject.name = 'minecraft-mods'
+
+// build.sh supplies the validated project names from mods.json.
+def projects = providers.gradleProperty('modProjects').orNull
+if (!projects) {
+    throw new GradleException('Run ./build.sh to build the mods.')
+}
+
+projects.tokenize().each { suffix ->
+    include(suffix)
+    project(":${suffix}").projectDir = file("mods/$suffix")
+}

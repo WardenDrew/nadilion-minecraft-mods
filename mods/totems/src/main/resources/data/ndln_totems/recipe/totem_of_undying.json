@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": ["LLL", "LTL", "LLL"],
+  "key": {
+    "L": "minecraft:lapis_lazuli",
+    "T": "ndln_totems:uncharged_totem"
+  },
+  "result": {
+    "id": "minecraft:totem_of_undying"
+  }
+}

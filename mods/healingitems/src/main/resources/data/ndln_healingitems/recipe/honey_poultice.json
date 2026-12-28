@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    "minecraft:paper",
+    "ndln_healingitems:herbal_powder",
+    "ndln_healingitems:herbal_powder",
+    "minecraft:honey_bottle"
+  ],
+  "result": {
+    "id": "ndln_healingitems:honey_poultice"
+  }
+}

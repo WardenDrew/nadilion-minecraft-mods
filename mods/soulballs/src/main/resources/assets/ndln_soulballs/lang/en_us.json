@@ -1,0 +1,12 @@
+{
+  "item.ndln_soulballs.cold_soulball_core": "Cold Soulball Core",
+  "item.ndln_soulballs.fused_soulball_core": "Fused Soulball Core",
+  "item.ndln_soulballs.soulball": "Soulball",
+  "item.ndln_soulballs.filled_soulball": "Filled Soulball",
+  "entity.ndln_soulballs.soulball": "Soulball",
+  "item.ndln_soulballs.soulball.captured": "Captured %s",
+  "item.ndln_soulballs.soulball.invalid_target": "This target cannot be captured",
+  "item.ndln_soulballs.soulball.capture_failed": "The mob broke free",
+  "item.ndln_soulballs.soulball.release_failed": "The mob could not be released",
+  "modmenu.summaryTranslation.ndln_soulballs": "Catch mobs, move them or change a spawner."
+}

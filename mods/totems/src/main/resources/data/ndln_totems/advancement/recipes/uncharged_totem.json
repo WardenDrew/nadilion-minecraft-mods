@@ -1,0 +1,14 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_echo_shard": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [{"items": "minecraft:echo_shard"}]
+      }
+    }
+  },
+  "rewards": {
+    "recipes": ["ndln_totems:uncharged_totem"]
+  }
+}

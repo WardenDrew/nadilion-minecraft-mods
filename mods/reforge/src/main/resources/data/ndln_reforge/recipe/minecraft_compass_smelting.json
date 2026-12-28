@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": [
+    "minecraft:compass",
+    "minecraft:recovery_compass"
+  ],
+  "cookingtime": 200,
+  "experience": 0.1,
+  "result": {
+    "id": "minecraft:iron_ingot",
+    "count": 2
+  }
+}

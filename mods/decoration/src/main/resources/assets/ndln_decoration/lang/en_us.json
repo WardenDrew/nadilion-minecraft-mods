@@ -1,0 +1,7 @@
+{
+  "block.ndln_decoration.glowstone_glass": "Glowstone Glass",
+  "block.ndln_decoration.sink": "Sink",
+  "container.ndln_decoration.sink.input": "Input",
+  "container.ndln_decoration.sink.output": "Output",
+  "modmenu.summaryTranslation.ndln_decoration": "Light up windows and automate water filling."
+}

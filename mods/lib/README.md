@@ -13,9 +13,9 @@ The library adds no gameplay content on its own.
 
 ## Installation
 
-**Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API 0.170.0+26.3 · Java 25+**
+**Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API for Minecraft 26.3 · Java 25+**
 
-Put one copy of NadilionLib in your `mods` folder alongside your Nadilion mods.
+Put one copy of NadilionLib 1.0.1 or newer in your `mods` folder alongside your Nadilion mods.
 For multiplayer, install the library on the server and each client.
 
 If you use [Mod Menu](https://modrinth.com/mod/modmenu), turn on library visibility

@@ -6,7 +6,7 @@
 
 These mods run on **Minecraft Java Edition 26.3** with Fabric. Put
 [Fabric API](https://modrinth.com/mod/fabric-api) for Minecraft 26.3,
-NadilionLib and the Nadilion mods you want in your `mods` folder.
+NadilionLib 1.0.1 or newer and the Nadilion mods you want in your `mods` folder.
 For multiplayer, install the same set on the server and each client.
 
 Each player guide covers recipes, controls and compatibility.

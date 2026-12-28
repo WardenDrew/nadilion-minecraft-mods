@@ -4,12 +4,12 @@
     {
       "id": "ndln_lib",
       "name": "NadilionLib",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "id": "ndln_reforge",
       "name": "Nadilion Reforge",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "depends": [
         "ndln_lib"
       ]
@@ -25,7 +25,7 @@
     {
       "id": "ndln_enchants",
       "name": "Nadilion Enchants",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "depends": [
         "ndln_lib"
       ]

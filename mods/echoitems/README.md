@@ -40,9 +40,9 @@ durability and a two-second cooldown. It accepts Unbreaking but rejects Mending.
 
 ## Installation
 
-**Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API 0.170.0+26.3 · Java 25+**
+**Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API for Minecraft 26.3 · Java 25+**
 
 Place Nadilion Echo Items and [NadilionLib](https://github.com/WardenDrew/nadilion-minecraft-mods/tree/main/mods/lib#readme)
-1.0.0 or newer in your `mods` folder. For multiplayer, install both on the
+1.0.1 or newer in your `mods` folder. For multiplayer, install both on the
 server and each client. [Mod Menu](https://modrinth.com/mod/modmenu) is optional
 on the client.

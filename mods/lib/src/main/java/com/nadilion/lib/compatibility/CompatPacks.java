@@ -13,8 +13,8 @@ public final class CompatPacks {
     public static void register(String targetMod, Identifier id, Component title) {
         FabricLoader loader = FabricLoader.getInstance();
         if (loader.isModLoaded(targetMod)) {
-            ResourceLoader.registerBuiltinPack(id, "resourcepacks/" + id.getPath(),
-                    loader.getModContainer(id.getNamespace()).orElseThrow(), title, PackActivationType.ALWAYS_ENABLED);
+            ResourceLoader.registerBuiltinPack(id, loader.getModContainer(id.getNamespace()).orElseThrow(),
+                    title, PackActivationType.ALWAYS_ENABLED);
         }
     }
 }

@@ -49,7 +49,7 @@ for the Fabric IDs.
 
 ## For developers
 
-The build uses Fabric API `0.170.0+26.3`.
+The build uses Fabric API `0.162.0+26.3`.
 
 ### Set up Java
 

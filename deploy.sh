@@ -292,7 +292,7 @@ instance_status() {
     game_status "$1"
 }
 
-# Remove older releases and backups of one mod in the current directory.
+# Remove older releases of one mod in the current directory.
 # Parameters
 #   $1 is the exact Fabric ID to match.
 #   $2 is an optional JAR filename to keep.
@@ -304,18 +304,16 @@ remove_versions() {
     # New release that must survive cleanup.
     local keep=${2:-}
 
-    # Candidate JAR or backup in the current directory.
+    # Candidate JAR in the current directory.
     local file
 
-    # The globs can also match unrelated mods that share the ID prefix.
-    # The anchored regex below permits only the exact ID, an optional
-    # numeric version, .jar and an optional .bak. For example, ndln_lib
-    # can remove ndln_lib-1.0.jar.bak but must leave ndln_lib_extra.jar.
-    for file in "$id"*.jar "$id"*.jar.bak; do
+    # Match the exact ID with an optional numeric version so ndln_lib
+    # leaves ndln_lib_extra.jar alone.
+    for file in "$id"*.jar; do
         if ! [[ -f $file && $file != "$keep" ]]; then
             continue
         fi
-        if ! [[ $file =~ ^"$id"(-[0-9]+(\.[0-9]+)*)?\.jar(\.bak)?$ ]]; then
+        if ! [[ $file =~ ^"$id"(-[0-9]+(\.[0-9]+)*)?\.jar$ ]]; then
             continue
         fi
 
@@ -798,7 +796,7 @@ review_hosts() {
         # pressing it cannot start installation.
         if [[ $all_stopped == true ]]; then
             echo 'Keep all games closed until deployment completes.' \
-                'Installation removes old JARs and backups for selected mods.'
+                'Installation removes old JARs for selected mods and preserves .jar.bak files.'
             menu_key '[y] Install  [r] Recheck  [b] Back' yrb
         else
             echo 'All selected games must report stopped before installation.' \

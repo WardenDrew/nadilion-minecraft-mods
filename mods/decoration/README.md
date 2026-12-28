@@ -24,13 +24,13 @@ To automate filling, feed empty containers in from above or behind with a
 hopper and collect full ones from below. A dispenser facing the sink can
 also fill empty buckets.
 
-Sinks keep their inventories when you upgrade a HaskellFam world.
+Sinks keep their inventories when you upgrade your world.
 
 ## Installation
 
 **Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API 0.170.0+26.3 · Java 25+**
 
-Place Nadilion Decoration and [NadilionLib](https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/lib#readme)
+Place Nadilion Decoration and [NadilionLib](https://github.com/WardenDrew/nadilion-minecraft-mods/tree/main/mods/lib#readme)
 1.0.0 or newer in your `mods` folder. For multiplayer, install both on the
 server and each client. [Mod Menu](https://modrinth.com/mod/modmenu) is optional
 on the client.

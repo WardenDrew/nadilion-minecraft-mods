@@ -38,8 +38,8 @@ one mob and takes up one inventory slot.
 - **Change a spawner.** Right-click a monster spawner with the ball to set
   its mob type. This works even without Nadilion Spawners.
 
-Both actions consume the ball. Existing filled balls from HaskellFam retain
-their captured mobs.
+Both actions consume the ball. Filled Soulballs keep their captured mobs when
+you upgrade.
 
 ## Customizing capture rules
 
@@ -50,7 +50,7 @@ prevent captures or to `ndln_soulballs:soulball_easy_capture` to improve the odd
 
 **Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API 0.170.0+26.3 · Java 25+**
 
-Place Nadilion Soulballs and [NadilionLib](https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/lib#readme)
+Place Nadilion Soulballs and [NadilionLib](https://github.com/WardenDrew/nadilion-minecraft-mods/tree/main/mods/lib#readme)
 1.0.0 or newer in your `mods` folder. For multiplayer, install both on the
 server and each client. [Mod Menu](https://modrinth.com/mod/modmenu) is optional
 on the client.

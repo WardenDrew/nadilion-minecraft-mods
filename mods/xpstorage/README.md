@@ -39,13 +39,13 @@ Pick up an echo shard to unlock both recipes. Leave unlisted slots empty.
 | Middle | Diamond in the center | Obsidian, echo shard, obsidian |
 | Bottom | Echo shard in each corner | Obsidian, sculk catalyst, obsidian |
 
-Gems from HaskellFam keep their stored XP when you upgrade.
+XP Gems keep their stored XP when you upgrade.
 
 ## Installation
 
 **Minecraft Java Edition 26.3 · Fabric Loader 0.19.5+ · Fabric API 0.170.0+26.3 · Java 25+**
 
-Place Nadilion XP Storage and [NadilionLib](https://github.com/WardenDrew/mc-haskellfam-mod/tree/main/mods/lib#readme)
+Place Nadilion XP Storage and [NadilionLib](https://github.com/WardenDrew/nadilion-minecraft-mods/tree/main/mods/lib#readme)
 1.0.0 or newer in your `mods` folder. For multiplayer, install both on the
 server and each client. [Mod Menu](https://modrinth.com/mod/modmenu) is optional
 on the client.

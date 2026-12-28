@@ -34,15 +34,14 @@ tracker. Enable library visibility to see NadilionLib.
 
 ### Upgrading an existing world
 
-If you’re upgrading from HaskellFam, close Minecraft and back up your world.
-Remove the old HaskellFam JAR from the server and each client. **Before you
-open the save**, install NadilionLib and every mod that provides content
-your world uses.
+Close Minecraft and back up your world. Remove outdated mod JARs from the
+server and each client. **Before you open the save**, install NadilionLib
+and every mod that provides content your world uses.
 
-Each mod split out of HaskellFam uses its Fabric ID as its namespace. For example,
-`haskellfam:sink` loads as `ndln_decoration:sink`. Old registry IDs resolve to
-the new entries when the owning mod is installed. Saved recipes and advancements
-also migrate on load. Vanilla IDs such as `minecraft:recovery_compass` stay the same.
+Each mod uses its Fabric ID as its namespace. For example, the sink uses
+`ndln_decoration:sink`. With the corresponding mods installed, older registry
+IDs, saved recipes and advancements migrate on load. Vanilla IDs such as
+`minecraft:recovery_compass` stay the same.
 
 Update custom commands, data packs and resource packs to use the owning mod's
 namespace, including tag references and file paths. See the project table above
@@ -116,11 +115,11 @@ Java code goes in `com.nadilion.<suffix>`.
 > [!WARNING]
 > We use `deploy.sh` internally for our household’s Prism Launcher instances
 > on Linux. **Use it at your own risk on other setups.** It removes older
-> JARs and `.jar.bak` files for the mods you select. Back up your instances
+> JARs for the mods you select. Back up your instances
 > before running it.
 
 The script manages only Nadilion mods listed in [mods.json](mods.json).
-Install Fabric API separately and remove any old HaskellFam JAR by hand.
+Install Fabric API separately.
 
 ### Select mods
 
@@ -145,6 +144,6 @@ After mod selection, the host menu responds to single keys. Press Enter after ty
 3. Ask everyone to close Minecraft before you install the mods. Prism can stay open. Press `r` to refresh statuses, `b` to go back and add hosts, or `q` to cancel.
 4. Once every game reports `stopped`, press `y` to install. Keep Minecraft closed on all selected hosts until deployment finishes. The script won’t check again after you confirm.
 
-For each selected mod, the script verifies the staged JAR with SHA-256, installs it and removes the previous versions. It keeps no backup.
+For each selected mod, the script verifies the staged JAR with SHA-256, installs it and removes the previous versions. It preserves existing `.jar.bak` files but creates no new backups.
 
 The script uses Bash, Linux utilities and local `unzip` and `jq`. Local installs require no SSH. For remotes, OpenSSH handles authentication in your terminal. Each remote needs SFTP for the upload and SSH shell access for discovery, status checks and installation.

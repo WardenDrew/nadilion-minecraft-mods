@@ -1,8 +1,8 @@
 # Nadilion XP Storage
 
-Bank up to **50,000 experience points** in a single XP Gem. Leave it at home
-before a risky trip, give a friend the last few points they need to enchant
-or spend your savings on Mending repairs.
+An XP Gem holds up to **50,000 experience points**. Leave it at home before
+a risky trip or take it with you to share XP with a friend. At an XP Obelisk,
+you can use the stored XP to repair Mending gear.
 
 ## Use an XP Gem
 
@@ -12,9 +12,9 @@ or spend your savings on Mending repairs.
 | Use while standing | Withdraw 5 XP |
 | Left-click another player | Give them 5 XP from the gem without damage or knockback |
 
-Hold use to repeat the transfer every five ticks. After five seconds, it
-speeds up to once a tick. If you change your sneak state, release and press
-use again to resume.
+Hold the use button to transfer XP every five ticks. After five seconds,
+the gem transfers XP every tick. If you start or stop sneaking, release
+the button and press it again to resume.
 
 ## Transfer levels at an XP Obelisk
 

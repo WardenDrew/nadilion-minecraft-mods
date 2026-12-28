@@ -1,8 +1,8 @@
 # Nadilion Sculk Plus
 
-A kill beside a sculk catalyst can leave more than a patch of sculk behind.
-Watch for small cyan markings in the dark. Each Sculk Mite that escapes with
-enough XP can grow into a wall-climbing Sculk Walker.
+After a kill near a sculk catalyst, watch for tiny cyan markings in the dark.
+They belong to Sculk Mites. If a mite collects enough XP, it can grow into
+a Sculk Walker that climbs walls.
 
 **Even a shrieker you place yourself can summon a Warden.** This also applies
 to shriekers grown by catalysts. The usual warning levels, cooldowns,
@@ -30,8 +30,7 @@ burst of sculk souls. Walkers climb walls and hunt players even in daylight.
 | --- | --- | --- | --- |
 | 36 | 10 | 5 | 1–3 Sculk Chitin |
 
-To try both encounters in Creative, look for the Sculk Mite and Sculk Walker
-in the Spawn Eggs tab.
+In Creative, you’ll find both the Sculk Mite and Sculk Walker in the Spawn Eggs tab.
 
 ## Installation
 

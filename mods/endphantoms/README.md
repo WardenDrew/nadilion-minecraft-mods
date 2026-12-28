@@ -5,12 +5,12 @@ alone or in pairs even if you slept just before entering the portal.
 
 ## Where they spawn
 
-Phantoms join the End’s natural monster spawns and start in flight **16 blocks
-above the island surface**. Sleeping resets your usual Overworld insomnia
-timer, but it won’t keep the skies clear in the End.
+Phantoms spawn naturally in the End, already in flight **16 blocks above
+the island surface**. Peaceful difficulty and the phantom spawning game
+rule both apply.
 
-Peaceful difficulty and the phantom spawning game rule both apply. Overworld
-phantom spawning stays unchanged.
+In the Overworld, phantoms still spawn as usual and sleeping resets your
+insomnia timer.
 
 ## Installation
 

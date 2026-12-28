@@ -6,8 +6,9 @@ rounded down, even when the item has just one use left.
 
 ## Recovering materials
 
-Use a furnace or blast furnace. Damage and enchantments do not affect the
-return. Smelting consumes the item, including its upgrades and enchantments.
+Smelt gear in a furnace or blast furnace. Damage and enchantments don’t
+change how much you get back. You lose the item and all its upgrades and
+enchantments.
 
 | Equipment | Material returned |
 | --- | ---: |
@@ -17,15 +18,18 @@ return. Smelting consumes the item, including its upgrades and enchantments.
 | Chestplate | 4 |
 | Horse or nautilus armor | 3 |
 
-Copper, iron and gold return ingots. Diamond returns diamonds.
-Chainmail returns iron nuggets in the same armor quantities. Animal armor
-uses the seven-piece leather horse armor pattern as its basis.
+Copper, iron and gold gear give you ingots. Diamond gear gives you diamonds,
+and chainmail gives you iron nuggets. The amount for animal armor comes
+from the seven pieces of leather needed to craft leather horse armor.
 
 **Netherite equipment cannot be recycled.**
 
-One-unit recipes round down to zero, so they get no new recipe. Existing
-nugget recipes for shovels, spears and knives still work. Empty buckets and
-spyglasses return one ingot. Clocks and both types of compass return two.
+If an item costs only one unit of material, half rounds down to zero.
+Reforge adds no recipe for those items. Existing nugget recipes for shovels,
+spears and knives still work.
+
+Empty buckets and spyglasses return one ingot. Clocks and both types of
+compass return two.
 
 ## Cut leather with a knife
 

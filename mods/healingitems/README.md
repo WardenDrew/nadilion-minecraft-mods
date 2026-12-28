@@ -1,8 +1,7 @@
 # Nadilion Healing Items
 
-Turn a handful of flowers into portable healing supplies. A simple Poultice
-restores two hearts, and a Disinfecting Poultice can refill a full ten-heart
-health bar.
+Grind small flowers into Herbal Powder to make poultices you can carry.
+A basic Poultice restores two hearts. A Disinfecting Poultice restores ten.
 
 ## Make a Mortar & Pestle
 
@@ -23,7 +22,7 @@ Alcohol for crafting. Drinking it costs one heart and causes Nausea for a minute
 
 ## Craft and apply a poultice
 
-Start with **one sheet of paper** and add the ingredients in the table in any
+Combine **one sheet of paper** with the ingredients for your poultice in any
 arrangement. You get an empty bottle back for each bottled ingredient.
 Hold the use button for **two seconds** to apply the poultice.
 

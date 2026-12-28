@@ -1,7 +1,7 @@
 # Nadilion Decoration
 
 Light a greenhouse with amber windows or build a kitchen with a working sink.
-The same sink can supply water bottles to a brewing station while you work.
+You can also hook the sink up to a brewing station to supply water bottles.
 
 ## Glowstone Glass
 
@@ -16,15 +16,15 @@ Use **Silk Touch** to move the glass without losing it.
 Fill both outer columns of a crafting table with six blocks of bricks. Put a copper
 ingot at the top of the middle column and a water bucket in each slot below it.
 
-- **Fill by hand.** Right-click the sink with an empty bucket or glass bottle.
-- **Fill a batch.** Open the sink with an empty hand and load the input slot.
-  The sink fills one container per second.
-- **Automate it.** Feed empty containers from above or behind with a hopper.
-  Collect filled containers from below. A dispenser facing the sink can also
-  fill empty buckets.
+Right-click the sink with an empty bucket or glass bottle to fill it. For a
+batch, open the sink with an empty hand and load the input slot. The sink
+fills one container per second.
 
-If you bring an existing HaskellFam world over to Decoration, your sinks keep
-their inventories.
+To automate filling, feed empty containers in from above or behind with a
+hopper and collect full ones from below. A dispenser facing the sink can
+also fill empty buckets.
+
+Sinks keep their inventories when you upgrade a HaskellFam world.
 
 ## Installation
 

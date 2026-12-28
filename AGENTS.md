@@ -1,5 +1,5 @@
 - Always build all mods through Gradle using `./build.sh` from the repository root
 - Check `./jvm.sh show` and run `./jvm.sh` if the pinned JDK is missing
 - Reuse the wrapper’s repository-local `.gradle/` cache
-- If a build fails, STOP and report why to the user with the reason why and suggested fixes
-- Never use python for any scripting
+- If a build fails, STOP. Explain the failure to the user and suggest fixes.
+- Never use Python for scripting

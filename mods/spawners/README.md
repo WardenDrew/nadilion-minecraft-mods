@@ -1,7 +1,7 @@
 # Nadilion Spawners
 
-Found a skeleton spawner far from home? Bring it back with a Silk Touch
-pickaxe and build your farm where you want it.
+Use a Silk Touch pickaxe to bring a skeleton spawner home and build your
+farm where you want it.
 
 ## Choose your pickaxe
 
@@ -10,8 +10,8 @@ pickaxe and build your farm where you want it.
 | Pickaxe with Silk Touch | The spawner with its mob type preserved |
 | Pickaxe without Silk Touch | One echo shard. The spawner is destroyed. |
 
-Hover over a collected spawner to see which mob it contains. Place it again
-to restore that mob type. A plain spawner with no saved mob defaults to a zombie.
+Hover over a collected spawner to see which mob it contains. It keeps that
+mob type when you place it. A spawner with no saved mob spawns zombies.
 
 ## Changing the mob
 

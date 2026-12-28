@@ -14,8 +14,8 @@ spawner.
 
 ## Catch a mob
 
-Throw an empty ball directly at a mob. It pulls the target closer and attempts
-a capture. The throw deals no damage, but a mob that escapes may fight back
+Throw an empty ball directly at a mob. The ball pulls the mob closer and
+tries to capture it. The throw deals no damage, but a mob that escapes may fight back
 or flee. Soulballs pass through players.
 
 Injured mobs are easier to catch. **Misses and failed attempts cost a ball.**
@@ -31,10 +31,10 @@ installed, animals such as deer, ducks and capybaras count as easy captures.
 ## Use a filled Soulball
 
 Pick up the ball that drops after a successful catch. Each filled ball holds
-one mob and takes its own inventory slot. Choose one use for it.
+one mob and takes up one inventory slot.
 
 - **Release the mob.** Throw the ball at a block. The mob returns at full health
-  with its previous aggression cleared. Hostile mobs can still attack again.
+  and forgets its previous target. Hostile mobs can attack again.
 - **Change a spawner.** Right-click a monster spawner with the ball to set
   its mob type. This works even without Nadilion Spawners.
 

@@ -1,8 +1,7 @@
 # Nadilion Totems
 
-Carry a shield, torch or map in your offhand and keep a Totem of Undying
-ready in your inventory. Totems stack up to **16** and work as soon as you
-carry them.
+A Totem of Undying works from your inventory, leaving your offhand free
+for a shield, torch or map. Totems stack up to **16**.
 
 ## Craft a totem
 

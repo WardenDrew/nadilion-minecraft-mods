@@ -1,7 +1,7 @@
 # NadilionLib
 
-NadilionLib is the shared library for Nadilion mods. Install it once, whether
-you play with a single mod like XP Storage or the whole collection.
+Install one copy of NadilionLib whether you play with a single Nadilion mod
+like XP Storage or the whole collection.
 
 ## What does it do?
 
@@ -9,8 +9,7 @@ The library handles shared features such as inventory screens, item registration
 and experience calculations. It also helps older HaskellFam worlds recognize
 items and blocks that now belong to individual Nadilion mods.
 
-**Installing the library alone adds no gameplay content.** Choose the gameplay
-mods you want and leave the others out.
+The library adds no gameplay content on its own.
 
 ## Installation
 
@@ -19,8 +18,8 @@ mods you want and leave the others out.
 Put one copy of NadilionLib in your `mods` folder alongside your Nadilion mods.
 For multiplayer, install the library on the server and each client.
 
-If you use [Mod Menu](https://modrinth.com/mod/modmenu), enable the option to
-show libraries to find NadilionLib in the list.
+If you use [Mod Menu](https://modrinth.com/mod/modmenu), turn on library visibility
+so NadilionLib appears in the list.
 
 ## Moving from HaskellFam
 

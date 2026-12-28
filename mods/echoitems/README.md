@@ -1,8 +1,7 @@
 # Nadilion Echo Items
 
-Spend echo shards on three ways to find what you’re looking for. Follow a
-friend through a cave, see where a sound came from or trace a vein of ore
-through solid stone.
+Use echo shards to craft gear that lets you follow a friend through a cave,
+see where a sound came from or trace a vein of ore through solid stone.
 
 ## Find friends with the Echo Compass
 
@@ -19,7 +18,7 @@ Equip the glasses in your helmet slot. Sounds within **32 blocks** send out
 visible rings, even behind walls. The glasses also inflict Blindness while
 you wear them, so take them off to restore normal sight.
 
-1. Surround a glass block with eight echo shards to make one Echo Lens. Make two.
+1. Make two Echo Lenses. For each one, surround a glass block with eight echo shards.
 2. Place a lens, an iron ingot and the other lens across the top row.
 3. Put one iron ingot below each lens and leave the remaining slots empty.
 

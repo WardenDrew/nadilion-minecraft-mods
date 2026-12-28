@@ -6,8 +6,7 @@ cane up to five blocks tall.
 ## Plant wildflowers
 
 Combine **four small flowers** in any arrangement to make one Wildflower Seed.
-You can mix different flowers. Plant the seed on farmland and wait for it to
-mature.
+The flowers can be different types. Plant the seed on farmland.
 
 A mature crop yields **one to three random small flowers** and seeds for the
 next planting. Fortune increases the seed yield, just as it does for wheat.
@@ -21,8 +20,8 @@ block. This works even when there’s no grass nearby to spread.
 
 ## Grow taller sugar cane
 
-Plant sugar cane as usual and leave five blocks of vertical space. Existing
-farms can take advantage of the extra height without new seeds or tools.
+Plant sugar cane as usual and leave five blocks of vertical space. Cane in
+existing farms grows taller too, with no new seeds or tools.
 
 ## Installation
 

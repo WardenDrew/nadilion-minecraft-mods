@@ -11,12 +11,12 @@ that helps them decide whether to install the mod.]
 ## Getting started
 
 1. [Explain how to find or craft the first item, or where the change appears.]
-2. [Give the action or control and what the player should see.]
-3. [Point out an important cost, restriction or way to avoid losing an item.]
+2. [Tell players which control to use and what they should see.]
+3. [Flag any costs or restrictions and explain how to avoid losing items.]
 
 ## [Feature or recipe name]
 
-[Use descriptive headings for the rest of the features. Include exact quantities,
+[Give each remaining feature a descriptive heading. Include exact quantities,
 controls, limits and changes to vanilla behavior. Use a table for comparisons.]
 
 | Item | Ingredients | Result |

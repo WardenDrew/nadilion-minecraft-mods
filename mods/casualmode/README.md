@@ -1,8 +1,8 @@
 # Nadilion Casual Mode
 
-Spend less time waiting for a bite or hunting for pearls. Casual Mode changes
-fishing and a handful of loot tables, and gives you new ways to craft items
-like tridents and budding amethyst.
+Fish bite sooner, and endermen drop at least one pearl. Casual Mode also
+changes drops from ores and other mobs. You can even craft tridents and
+budding amethyst.
 
 ## Fishing
 
@@ -18,9 +18,10 @@ countdown can pause, but the wait stays within 15 seconds.
 | Lapis ore, including deepslate | 4–27 lapis lazuli |
 | Redstone ore, including deepslate | 4–15 redstone dust |
 
-Each level of Fortune up to III adds a roll and you keep the highest result.
-Silk Touch still drops the block. **Crafting glowstone now takes nine dust**
-in a full crafting grid.
+Each level of Fortune up to III adds one roll. You keep the highest result.
+Silk Touch still drops the block.
+
+To craft glowstone, fill all nine slots with glowstone dust.
 
 ## Mob drops
 

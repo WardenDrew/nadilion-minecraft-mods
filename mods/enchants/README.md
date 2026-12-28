@@ -1,8 +1,11 @@
 # Nadilion Enchants
 
-Keep a favorite pickaxe through death, cross a lava lake on foot or copy a
-rare enchanted book for a friend. Nadilion Enchants adds three enchantments,
-raises two vanilla limits and changes how Infinity bows use arrows.
+Soulbound lets you keep your favorite pickaxe when you die. Lava Walker
+lets you cross a lava lake on foot, and Soul Harvester can double the XP
+you earn from kills.
+
+You can also copy enchanted books for friends. The mod raises two vanilla
+enchantment limits and changes how Infinity bows use arrows.
 
 ## Keep your gear with Soulbound
 
@@ -37,7 +40,7 @@ can repair Mending gear.
 | III | 75% |
 | IV | 100% |
 
-Soul Harvester conflicts with Looting. Choose Looting for extra drops.
+Soul Harvester conflicts with Looting, so choose Looting if you want extra drops.
 
 ## Level V enchantments
 

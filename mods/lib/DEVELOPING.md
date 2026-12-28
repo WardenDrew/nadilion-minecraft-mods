@@ -7,7 +7,7 @@ to clear all selections, then select NadilionLib and press Enter.
 
 ## Use it from another mod
 
-Add the project dependency to the consuming mod's `build.gradle`.
+Add this dependency to your mod’s `build.gradle`.
 
 ```groovy
 dependencies {
@@ -15,10 +15,10 @@ dependencies {
 }
 ```
 
-Add `"ndln_lib": ">=${lib_version}"` to `depends` in the consuming
-mod's `fabric.mod.json`. The root build reads the library version from
-[mods.json](../../mods.json). List `"ndln_lib"` in the consuming mod's
-`depends` array there so deployment includes the separate library JAR.
+Add `"ndln_lib": ">=${lib_version}"` to `depends` in your mod’s
+`fabric.mod.json`. The root build reads the library version from
+[mods.json](../../mods.json). In that file, add `"ndln_lib"` to your mod’s
+`depends` array so deployment includes the library JAR.
 
 ## Helpers
 
@@ -39,8 +39,9 @@ mod's `fabric.mod.json`. The root build reads the library version from
   Reference these only from client code.
 - `experience.Experience` converts XP points and levels, calculates a player's
   spendable points and prices level changes while preserving partial progress.
-- `world.BlockScanner.forEach` visits matches inside a spherical radius in
-  loaded chunks, skipping empty sections and checking palettes first.
+- `world.BlockScanner.forEach` visits matching blocks within a sphere. It
+  searches only loaded chunks, skips empty sections and checks each section’s
+  palette before scanning individual blocks.
 - `compatibility.CompatPacks.register` enables a built-in resource pack when a
   specified companion mod is installed.
 
